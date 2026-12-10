@@ -1,0 +1,27 @@
+# Contributor: Miguel da Silva <midas@contauro.com>
+# Maintainer: Miguel da Silva <midas@contauro.com>
+pkgname=rc-service-ctl
+pkgver=0.5
+pkgrel=0
+pkgdesc="systemctl-like wrapper for the OpenRC service tools (rcctl)"
+url="https://gitlab.contauro.net/rc-service-ctl"
+arch="noarch"
+license="MIT"
+depends="openrc"
+source="rc-service-ctl.sh
+	test-rcctl.sh
+	"
+builddir="$srcdir"
+
+package() {
+	install -Dm755 rc-service-ctl.sh "$pkgdir"/usr/bin/rcctl
+}
+
+check() {
+	/bin/ash ./test-rcctl.sh ./rc-service-ctl.sh
+}
+
+sha512sums="
+9f658a035afb405e816871901545a9fa82098dec372db25195071c5e49c95653306311e53b2c50afbcc9de7291bc650cafce744fdd39fe86f1927df2e6afed8e  rc-service-ctl.sh
+ba21bfcd504b39550d34b8fa0f92734886fe6deae20676cafb6277d13d97503c57171206443223d2aba53baf5fbb11b28424c0612573caa3af84d152fc632abb  test-rcctl.sh
+"
