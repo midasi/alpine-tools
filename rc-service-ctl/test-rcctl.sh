@@ -73,17 +73,33 @@ svcline() {
     [ -f "$MOCK/uptime/$1" ] && msg=" started $(cat "$MOCK/uptime/$1")"
     line "$1" "$msg"
 }
+# -u: services without runlevel link, including those listed under default
+if [ "$1" = "-u" ]; then
+    for f in "$MOCK"/init.d/*; do
+        svc=${f##*/}
+        ls "$MOCK"/runlevels/*/"$svc" >/dev/null 2>&1 || svcline "$svc"
+    done
+    exit 0
+fi
 if [ "$1" = "-a" ]; then
     echo "Runlevel: boot"
     for f in "$MOCK"/runlevels/boot/*; do [ -L "$f" ] && svcline "${f##*/}"; done
 fi
+# Services in $MOCK/unused are in no runlevel and stopped: only -u lists them.
+# Services in $MOCK/needed and $MOCK/manual are listed in these sections.
 echo "Runlevel: default"
 for f in "$MOCK"/init.d/*; do
     svc=${f##*/}
     [ -e "$MOCK/runlevels/boot/$svc" ] && continue
+    [ -e "$MOCK/unused/$svc" ] && continue
+    [ -e "$MOCK/needed/$svc" ] && continue
+    [ -e "$MOCK/manual/$svc" ] && continue
     svcline "$svc"
 done
+echo "Dynamic Runlevel: needed/wanted"
+for f in "$MOCK"/needed/*; do [ -e "$f" ] && svcline "${f##*/}"; done
 echo "Dynamic Runlevel: manual"
+for f in "$MOCK"/manual/*; do [ -e "$f" ] && svcline "${f##*/}"; done
 exit 0
 EOF
 chmod +x "$mock/bin/"*
@@ -94,11 +110,24 @@ mksvc() {
     printf '#!/sbin/openrc-run\n' > "$mock/init.d/$name"
     for line do printf '%s\n' "$line" >> "$mock/init.d/$name"; done
     echo "$state" > "$mock/state/$name"
+    rm -f "$mock/unused/$name" "$mock/needed/$name" "$mock/manual/$name"
     # OpenRC lists started and crashed services in <svcdir>/started
     rm -f "$mock/svcdir/started/$name"
     case "$state" in started|crashed)
         ln -s "$mock/init.d/$name" "$mock/svcdir/started/$name" ;;
     esac
+}
+
+# A stopped service in no runlevel, listed only by rc-status -u: mkunused <name>
+mkunused() {
+    mksvc "$1" stopped
+    touch "$mock/unused/$1"
+}
+
+# A started service in a dynamic runlevel: mkdynamic <needed|manual> <name>
+mkdynamic() {
+    mksvc "$2" started
+    touch "$mock/$1/$2"
 }
 
 # Record the main process without cgroup:
@@ -156,8 +185,10 @@ shm_del='7f60-7f70 rw-s 00000000 00:01 66      /SYSV00000000 (deleted)'
 reset() {
     rm -rf "$mock/init.d/"* "$mock/state/"* "$mock/fail/"* \
         "$mock/runlevels/"*/* "$mock/calls" "$work/pwned" \
-        "$mock/cgroup" "$mock/proc" "$mock/svcdir" "$mock/pids" "$mock/uptime"
-    mkdir -p "$mock/cgroup" "$mock/proc" "$mock/svcdir/started" "$mock/uptime"
+        "$mock/cgroup" "$mock/proc" "$mock/svcdir" "$mock/pids" "$mock/uptime" \
+        "$mock/unused" "$mock/needed" "$mock/manual"
+    mkdir -p "$mock/cgroup" "$mock/proc" "$mock/svcdir/started" "$mock/uptime" \
+        "$mock/unused" "$mock/needed" "$mock/manual"
     : > "$mock/calls"
     mksvc nginx   started 'description="Nginx web server"' \
         'extra_started_commands="reload"' 'reload() {' '  :' '}'
@@ -199,11 +230,19 @@ t() { tname=$1; reset; }
 
 # --- usage and parsing ---------------------------------------------------------
 
-t "no arguments shows usage"
-run; expect_rc 1; expect_err "Usage:"
+t "no arguments shows the short usage without exit status"
+run; expect_rc 1; expect_err "Usage:"; expect_err "several at once"
+expect_err "<service> [service...]"; expect_err "e.g. rc-service-ctl.sh restart"
+printf '%s\n' "$errout" | grep -q "Exit status" && bad "exit status in short usage" || ok
 
-t "help"
-run -h; expect_rc 0; expect_err "Usage:"
+t "help shows usage, notes and exit status"
+run -h; expect_rc 0; expect_err "Usage:"; expect_err "Exit status:"
+expect_err "Every service"
+run --help; expect_rc 0; expect_err "Exit status:"
+
+t "usage error shows the short usage"
+run -x; expect_rc 1; expect_err "Usage:"
+printf '%s\n' "$errout" | grep -q "Exit status" && bad "exit status in short usage" || ok
 
 t "unknown command"
 run frobnicate nginx; expect_rc 1; expect_err "unknown command"
@@ -452,6 +491,70 @@ expect_no_out " * nginx: restart needed"
 t "status -a without problems is identical to rc-status -a"
 run status -a; expect_rc 0
 expect_out_exact "$(MOCK=$mock COLUMNS=80 "$mock/bin/rc-status" -a)"
+
+t "status --all: services in no runlevel in a last section, marked disabled"
+mkunused sshd; mkunused rsyncd
+run status --all; expect_rc 0; expect_call "rc-status -u"
+pad() { printf ' %-*s [  stopped, disabled  ]' $((80 - 25)) "$1"; }
+expect_out_exact "$(MOCK=$mock COLUMNS=80 "$mock/bin/rc-status" -a)
+Not in any runlevel
+$(pad rsyncd)
+$(pad sshd)"
+
+t "status --all: disabled lines keep the width"
+mkunused sshd
+run status --all
+line=$(printf '%s\n' "$out" | grep '^ sshd')
+[ ${#line} -eq 80 ] && ok || bad "width ${#line}, expected 80"
+
+t "status: service started by hand in no runlevel is marked disabled"
+mkdynamic manual sshd
+run status; expect_rc 0
+expect_out "$(printf ' %-*s [  started, disabled  ]' $((80 - 25)) sshd)"
+
+t "status: started by hand but enabled in another runlevel is not marked"
+mkdynamic manual sshd
+mkdir -p "$mock/runlevels/nonetwork"
+ln -s "$mock/init.d/sshd" "$mock/runlevels/nonetwork/sshd"
+run status; expect_out "$(raw_status 80 | grep '^ sshd')"; expect_no_out "disabled"
+
+t "status: needed/wanted services are not marked disabled"
+mkdynamic needed sysfs
+run status; expect_out_exact "$(raw_status 80)"
+
+t "status: disabled and restart needed"
+mkdynamic manual sshd
+mkproc openrc.sshd 108 "$lib_del"
+run status; expect_out "[  started, disabled, restart needed  ]"
+
+t "status: disabled with uptime"
+mkdynamic manual sshd
+echo "2 day(s) 01:00:00 (0)" > "$mock/uptime/sshd"
+run status; expect_out "[  started 2 day(s) 01:00:00 (0), disabled ]"
+
+t "status: only services in the manual section are marked"
+# crond is in no runlevel too, but listed under default by the mock
+run status; expect_no_out "disabled"
+
+t "status --all: services already listed are not repeated"
+mkunused sshd
+run status --all
+# crond and ntpd are in no runlevel too, but listed under default
+[ "$(printf '%s\n' "$out" | grep -c '^ crond ')" -eq 1 ] && ok || bad "crond repeated"
+[ "$(printf '%s\n' "$out" | grep -c '^ ntpd ')" -eq 1 ] && ok || bad "ntpd repeated"
+
+t "status --all: no section if nothing is left"
+run status --all; expect_no_out "Not in any runlevel"
+
+t "status --all: section follows COLUMNS"
+mkunused sshd
+COLUMNS=120 run status --all
+line=$(printf '%s\n' "$out" | grep '^ sshd')
+[ ${#line} -eq 120 ] && ok || bad "width ${#line}, expected 120"
+
+t "status without --all does not list services in no runlevel"
+mkunused sshd
+run status; expect_no_call "rc-status -u"; expect_no_out "sshd"
 
 t "--all with a service is rejected"
 run status -a nginx; expect_rc 1; expect_err "--all only works with status"

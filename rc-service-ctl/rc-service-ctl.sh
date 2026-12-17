@@ -29,37 +29,67 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 #
-# Version: 0.5 - 2026-09-11
-# Last change: exit codes of actions are propagated, status exits with 3
-#              if a service is not running, safer info output, status shows
-#              services needing a restart, new command need-restart
+# Version: 0.6 - 2026-12-15
+# Last change: shorter usage without arguments, the exit status only in
+#              --help, status --all also lists services in no runlevel,
+#              the status overview marks disabled services
 #
 
+# Short usage, shown without arguments and on usage errors (exit 1)
+# and as the first part of --help (exit 0)
 usage() {
-    echo >&2 "Wrapper for openrc tools to control multiple services at once"
-    echo >&2
-    echo >&2 "Usage: $(basename "$0") [options] <command> [service...]"
-    echo >&2
-    echo >&2 "Commands: start | stop | reload | restart | enable | disable | status | info |"
-    echo >&2 "          try-restart | reload-or-restart | try-reload-or-restart | need-restart"
-    echo >&2 "Service: one or multiple services separated by blanks"
-    echo >&2 "         (optional for status and need-restart: all services)"
-    echo >&2
-    echo >&2 "status and need-restart report services using replaced binaries or libraries"
-    echo >&2 "(e.g. after apk upgrade); need-restart explains when it cannot check a service."
-    echo >&2 "Run them as root."
-    echo >&2
-    echo >&2 "Options:"
-    echo >&2 " -q, --quiet          Run quietly"
-    echo >&2 " -a, --all            status without service: show all runlevels"
-    echo >&2 " -h, --help           Show this help"
-    echo >&2
-    echo >&2 "Exit status: 0 success,"
-    echo >&2 "             1 error (unknown service or failed action),"
-    echo >&2 "             2 need-restart: at least one service needs a restart,"
-    echo >&2 "             3 status: at least one service is not running,"
-    echo >&2 "               need-restart: at least one service could not be checked"
-    exit "${1:-0}"
+    name=$(basename "$0")
+    cat >&2 <<EOF
+Control OpenRC services with systemctl-like commands, several at once.
+
+Usage: $name [options] <command> <service> [service...]
+       e.g. $name restart nginx php-fpm83
+
+Commands:
+  start, stop, restart, reload    control the services
+  try-restart                     restart the services that are not stopped
+  reload-or-restart               reload if supported, else restart;
+                                  start stopped services
+  try-reload-or-restart           same, but skip stopped services
+  enable, disable                 add to / remove from the default runlevel
+  status [service...]             state of the services; without service:
+                                  overview of the current runlevel
+  need-restart [service...]       services using replaced binaries or
+                                  libraries; without service: all started
+  info <service...>               systemctl-style properties
+
+Options:
+  -a, --all     status overview: all runlevels and services in none
+  -q, --quiet   run quietly
+  -h, --help    full help, including the exit status
+EOF
+    [ $# -gt 0 ] && exit "$1"
+    return 0
+}
+
+# Full help: the short usage, notes and the exit status
+help() {
+    usage
+    cat >&2 <<EOF
+
+Services are separated by blanks, a .service suffix is ignored. Every service
+is handled, even if an earlier one fails.
+
+status and need-restart report services that use replaced binaries or
+libraries (e.g. after apk upgrade); need-restart explains when it cannot
+check a service. Run them as root.
+
+The status overview marks services in no runlevel as disabled: those started
+by hand and, with --all, the ones listed under "Not in any runlevel".
+
+Exit status:
+  0  success
+  1  error (unknown service or failed action)
+  2  need-restart: at least one service needs a restart
+  3  status: at least one service is not running;
+     need-restart: at least one service could not be checked
+EOF
+    exit 0
 }
 
 # Print an error in OpenRC style, coloured only on a terminal
@@ -163,7 +193,9 @@ need_restart() {
 }
 
 # Print the rc-status overview and mark services that need a restart:
-# "[ started, restart needed ]" in yellow. rc-status loses its colours in a
+# "[ started, restart needed ]" in yellow, and services that are disabled
+# but started by hand or listed with --all: "[ stopped, disabled ]".
+# rc-status loses its colours in a
 # pipe, so the service lines are drawn again here, right-aligned like
 # rc-status does and coloured with OpenRC's default colours on a terminal.
 # Lines that cannot be parsed are printed unchanged. Only listed services 
@@ -181,6 +213,37 @@ status_overview() {
     out=$(COLUMNS=$cols rc-status $showall)
     rc=$?
 
+    # With --all, also the services in no runlevel: rc-status -a omits a
+    # stopped service that is not enabled, e.g. one started by hand and
+    # stopped again. Services already listed (started ones appear under
+    # needed/wanted or manual) are not repeated.
+    if [ -n "$showall" ]; then
+        unused=$(COLUMNS=$cols rc-status -u) || rc=$?
+        listed=$(printf '%s\n' "$out" | sed -n 's/^ \([^ ]*\) .*\]$/\1/p')
+        unused=$(printf '%s\n' "$unused" | awk -v listed="$listed" '
+            BEGIN { n = split(listed, l, "\n"); for (i = 1; i <= n; i++) seen[l[i]] = 1 }
+            /^ [^ ]+ +\[ .* \]$/ && !($1 in seen)')
+        [ -n "$unused" ] && out="$out
+Not in any runlevel
+$unused"
+    fi
+
+    # Services started by hand that are in no runlevel are disabled, like
+    # "info" reports them. The manual section also lists services that are
+    # enabled in another runlevel, hence the link check. Services started as
+    # dependency (needed/wanted) or by hotplug are not meant to be enabled
+    # and stay unmarked.
+    disabled=""
+    for svc in $(printf '%s\n' "$out" | awk '
+            /Runlevel: / { manual = ($0 == "Dynamic Runlevel: manual"); next }
+            manual && /^ [^ ]+ +\[ .* \]$/ { print $1 }'); do
+        enabled=0
+        for link in "$runleveldir"/*/"$svc"; do
+            [ -L "$link" ] && enabled=1 && break
+        done
+        [ $enabled -eq 0 ] && disabled="$disabled $svc"
+    done
+
     # Check the started services in the list
     restart=""
     if [ -z "$quiet" ]; then
@@ -190,15 +253,21 @@ status_overview() {
         done
     fi
 
-    printf '%s\n' "$out" | awk -v cols="$cols" -v tty=$tty -v restart="$restart" '
+    printf '%s\n' "$out" | awk -v cols="$cols" -v tty=$tty -v restart="$restart" \
+            -v disabled="$disabled" '
         BEGIN {
             n = split(restart, r, " ")
             for (i = 1; i <= n; i++) need[r[i]] = 1
+            n = split(disabled, d, " ")
+            for (i = 1; i <= n; i++) dis[d[i]] = 1
             if (tty) {
                 B = "\033[1;34m"; G = "\033[1;32m"; Y = "\033[1;33m"
                 R = "\033[1;31m"; H = "\033[1;36m"; N = "\033[0m"
             }
         }
+        # Current section: the manual runlevel or the services in no runlevel
+        /Runlevel: / { manual = ($0 == "Dynamic Runlevel: manual"); unused = 0 }
+        /^Not in any runlevel$/ { manual = 0; unused = 1 }
         # Service line: " name<spaces> [ msg ]"
         /^ [^ ]+ +\[ .* \]$/ {
             name = $1
@@ -212,12 +281,23 @@ status_overview() {
             if (word == "started") c = G
             else if (word ~ /^(starting|inactive|scheduled|failed)$/) c = Y
 
+            # Suffixes inside the padding of rc-status: "stopped" becomes
+            # "stopped, disabled", "started 2 day(s) ..." gets them at the end
+            trail = sub(/ $/, "", msg) ? " " : ""
+
+            # Disabled: started by hand or listed in no runlevel. Stopped is
+            # normal then and not shown in red.
+            if (unused || (manual && name in dis)) {
+                msg = msg ", disabled"
+                if (word == "stopped") c = N
+            }
+
             # Restart needed: "started, restart needed" in yellow
             if (name in need) {
-                trail = sub(/ $/, "", msg) ? " " : ""
-                msg = msg ", restart needed" trail
+                msg = msg ", restart needed"
                 c = Y
             }
+            msg = msg trail
             pad = cols - (length(msg) + 5) - (length(name) + 1)
             spaces = ""
             for (i = 0; i < pad; i++) spaces = spaces " "
@@ -230,6 +310,7 @@ status_overview() {
             print substr($0, 1, p) H substr($0, p + 1) N
             next
         }
+        tty && /^Not in any runlevel$/ { print H $0 N; next }
         { print }'
     return $rc
 }
@@ -263,7 +344,7 @@ for arg do
     [ $optend -eq 0 ] && case "$arg" in
         -q|--quiet) quiet="-q"; continue ;;
         -a|--all)   showall="-a"; continue ;;
-        -h|--help)  usage ;;
+        -h|--help)  help ;;
         --)         optend=1; continue ;;
         -*)         error "unknown option: $arg"; usage 1 ;;
     esac
