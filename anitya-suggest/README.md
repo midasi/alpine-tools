@@ -52,15 +52,36 @@ but Anitya does not list the APKBUILD's version; "Alpine is behind" means
 Anitya already knows a newer version. New projects are best verified with
 Anitya's dry-run version check before they are created.
 
-## Open questions for the infra team
+## Open question for the infra team
 
-1. **Versioned packages** (`clang16` ... `clang23`, `llvm16`, `lua5.1` ...
-   `lua5.4`): mapped to the general project, all but the newest would be
-   flagged outdated for good, so they are in `review`, with a per-major project
-   proposed where the family already uses one (`clang16`, `llvm16` ->
-   `llvm~16`, so `clang21` -> `llvm~21`). But `llvm16` is mapped to `llvm~16`
-   in Anitya, and pkgs.alpinelinux.org still shows it as "not found in
-   Anitya"; `llvm~16` also reports 23.1.8 as its newest version, so its
-   version filter does not work. How does pkgs.alpinelinux.org look a
-   mapping up, and are per-major projects (with a working version filter) the
-   way you want versioned packages handled, or should they stay unmapped?
+**Versioned packages** (`clang20` ... `clang23`, `llvm18` ... `llvm23`,
+`ffmpeg6` ... `ffmpeg8`, ...) are in `review` with a per-major project proposed
+(`llvm~20`, `ffmpeg~6`): mapped to the general project, all but the newest
+would be flagged outdated for good. Is that the way you want them, or should
+they stay unmapped? (pkgs.alpinelinux.org shows `llvm16` as "not found in
+Anitya", although it is mapped to `llvm~16`.)
+
+A per-major project must keep one major only. `llvm~16` (#369425) does not:
+it uses the GitHub backend with a regex, but Anitya applies a regex only with
+the `custom` backend, so it sees every tag and reports 23.1.8.
+
+**Our suggestion for LLVM:** keep the GitHub backend and filter instead of the
+regex, for `llvm~16` and for each new `llvm~NN` alike:
+
+| field | value |
+| --- | --- |
+| backend | `GitHub` |
+| version_url | `llvm/llvm-project` |
+| version_prefix | `llvmorg-` |
+| version_filter | every other major: `17.;18.;19.;20.;21.;22.;23.;24` (for `llvm~16`) |
+| pre_release_filter | `rc;init` |
+
+`version_filter` matches substrings and has no negation (`!16.` does not
+work), so each new LLVM major has to be added to the filters of the existing
+projects. Paging is no problem here: new tags come first, so a new 16.x or
+21.x release is seen, and Anitya keeps every version it once found. Only the
+older versions of a new project may be missing at first.
+
+Where upstream has a complete download directory, the `custom` backend needs
+no maintenance: `ceph~16` (#320486) reads `https://download.ceph.com/tarballs/`
+with the regex `ceph-(16\..*?)\.tar\.gz`. LLVM has no such list.
