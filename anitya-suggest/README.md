@@ -51,3 +51,16 @@ Notes in `reason`: "its version check needs a look" means the project is right
 but Anitya does not list the APKBUILD's version; "Alpine is behind" means
 Anitya already knows a newer version. New projects are best verified with
 Anitya's dry-run version check before they are created.
+
+## Open questions for the infra team
+
+1. **Versioned packages** (`clang16` ... `clang23`, `llvm16`, `lua5.1` ...
+   `lua5.4`): mapped to the general project, all but the newest would be
+   flagged outdated for good, so they are in `review`, with a per-major project
+   proposed where the family already uses one (`clang16`, `llvm16` ->
+   `llvm~16`, so `clang21` -> `llvm~21`). But `llvm16` is mapped to `llvm~16`
+   in Anitya, and pkgs.alpinelinux.org still shows it as "not found in
+   Anitya"; `llvm~16` also reports 23.1.8 as its newest version, so its
+   version filter does not work. How does pkgs.alpinelinux.org look a
+   mapping up, and are per-major projects (with a working version filter) the
+   way you want versioned packages handled, or should they stay unmapped?

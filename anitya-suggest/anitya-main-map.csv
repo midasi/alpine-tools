@@ -1,11 +1,6 @@
 repo,origin,pkgver,maintainer,suggestion,reason,project_id,project,ecosystem,homepage
 main,apache-mod-fcgid,2.3.9,Patrycja Rosa <alpine@ptrcnull.me>,map,folder apache.org/dist/httpd/mod_fcgid; lists 2.3.9,13295,mod_fcgid,http://httpd.apache.org/mod_fcgid/,https://httpd.apache.org/mod_fcgid/
 main,argtable2,2.13,mio <miyopan@e.email>,map,mapped by LibreELEC (+1 more); lists 2.13,17666,argtable,http://argtable.sourceforge.net/,https://argtable.sourceforge.io/
-main,boost1.84,1.84.0,Natanael Copa <ncopa@alpinelinux.org>,map,homepage boost.org; lists 1.84.0,6845,boost,https://www.boost.org,https://www.boost.org/
-main,clang20,20.1.8,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub llvm/llvm-project; lists 20.1.8,11811,clang,https://www.llvm.org,https://llvm.org/
-main,clang21,21.1.8,Achill Gilgenast <achill@achill.org>,map,GitHub llvm/llvm-project; lists 21.1.8,11811,clang,https://www.llvm.org,https://llvm.org/
-main,clang22,22.1.8,Achill Gilgenast <achill@achill.org>,map,GitHub llvm/llvm-project; lists 22.1.8,11811,clang,https://www.llvm.org,https://llvm.org/
-main,clang23,23.1.7,Aelin <aelin@nura.eco>,map,GitHub llvm/llvm-project; lists 23.1.7,11811,clang,https://www.llvm.org,https://llvm.org/
 main,cramfs,1.1,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Buildroot (+1 more); lists 1.1,21408,cramfs-tools,https://github.com/npitre/cramfs-tools,https://sourceforge.net/projects/cramfs/
 main,cunit,2.1.3,Francesco Colista <fcolista@alpinelinux.org>,map,mapped by Arch Linux (+3 more); lists 2.1.3,379,CUnit,http://sourceforge.net/projects/cunit/,https://cunit.sourceforge.net/
 main,cutter,1.04,Michael Mason <ms13sp@gmail.com>,map,homepage digitage.co.uk/digitage/software/linux-security/cutter; lists 1.04,16425,cutter,http://www.digitage.co.uk/digitage/software/linux-security/cutter,http://www.digitage.co.uk/digitage/software/linux-security/cutter
@@ -32,7 +27,6 @@ main,igmpproxy,0.4,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub pali/igmppro
 main,isl25,0.25,Timo Teräs <timo.teras@iki.fi>,map,folder libisl.sourceforge.io; lists 0.25,13286,isl,https://repo.or.cz/w/isl.git,http://isl.gforge.inria.fr/
 main,jitterentropy-library,3.6.3,,map,GitHub smuellerdd/jitterentropy-library; lists 3.6.3,29701,jitterentropy-library,http://www.chronox.de/jent.html,https://www.chronox.de/jent/
 main,judy,1.0.5,Andy Postnikov <apostnikov@gmail.com>,map,Sourceforge judy; lists 1.0.5,23331,Judy,http://judy.sourceforge.net/,https://judy.sourceforge.net/
-main,kyua,0.14.1,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Buildroot (+2 more); lists 0.14.1,16901,kyua,https://github.com/jmmv/kyua,https://github.com/freebsd/kyua
 main,ldapvi,1.7,ScrumpyJack <scrumpyjack@st.ilet.to>,map,homepage lichteblau.com/ldapvi; lists 1.7,392558,ldapvi,http://www.lichteblau.com/ldapvi/,http://www.lichteblau.com/ldapvi/
 main,libfastjson,1.2304.0,Ashley Sommer <ashleysommer@gmail.com>,map,GitHub rsyslog/libfastjson; lists 1.2304.0,12043,libfastjson,https://github.com/rsyslog/libfastjson,https://www.rsyslog.com/
 main,libigloo,0.9.5,Francesco Colista <fcolista@alpinelinux.org>,map,folder downloads.xiph.org/releases/igloo; lists 0.9.5,324406,libigloo,https://icecast.org/,https://icecast.org/
@@ -43,21 +37,14 @@ main,libsepol,3.11,Achill Gilgenast <achill@achill.org>,map,mapped by Buildroot 
 main,libspf2,1.2.11,Natanael Copa <ncopa@alpinelinux.org>,map,"homepage libspf2.org; Anitya's newest is 1.2.10, not 1.2.11: its version check needs a look",369508,libspf2,https://www.libspf2.org,https://www.libspf2.org/
 main,lksctp-tools,1.0.19,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub sctp/lksctp-tools; lists 1.0.19,21497,lksctp-tools,http://lksctp.sourceforge.net,https://lksctp.sourceforge.net/
 main,lldb,23.1.7,Patrycja Rosa <alpine@ptrcnull.me>,map,mapped by Solus; lists 23.1.7,1830,llvm,https://llvm.org,https://llvm.org/
-main,llvm20,20.1.8,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub llvm/llvm-project; lists 20.1.8,1830,llvm,https://llvm.org,https://llvm.org/
-main,llvm21,21.1.8,Achill Gilgenast <achill@achill.org>,map,GitHub llvm/llvm-project; lists 21.1.8,1830,llvm,https://llvm.org,https://llvm.org/
-main,llvm22,22.1.8,Achill Gilgenast <achill@achill.org>,map,GitHub llvm/llvm-project; lists 22.1.8,1830,llvm,https://llvm.org,https://llvm.org/
-main,llvm23,23.1.7,Aelin <aelin@nura.eco>,map,GitHub llvm/llvm-project; lists 23.1.7,1830,llvm,https://llvm.org,https://llvm.org/
 main,ltrace,0.7.3,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Buildroot (+3 more); lists 0.7.3,117364,ltrace,https://tracker.debian.org/pkg/ltrace,https://www.ltrace.org/
 main,lua-bit32,5.3.0,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Buildroot (+1 more); lists 5.3.0,242921,bit32,https://luarocks.org/modules/siffiejoe/bit32,https://github.com/keplerproject/lua-compat-5.2
 main,lua-cliargs,3.0.2,Jakub Jirutka <jakub@jirutka.cz>,map,GitHub amireh/lua_cliargs; lists 3.0.2,380917,lua_cliargs,https://github.com/amireh/lua_cliargs,https://github.com/amireh/lua_cliargs
-main,lua-luassert,1.9.0,Jakub Jirutka <jakub@jirutka.cz>,map,mapped by openSUSE; lists 1.9.0,380925,luassert,https://github.com/lunarmodules/luassert,https://github.com/Olivine-Labs/luassert
 main,lua-lxc,3.0.2,Carlo Landmeter <clandmeter@alpinelinux.org>,map,folder linuxcontainers.org/downloads/lxc; lists 3.0.2,387026,lua-lxc,https://linuxcontainers.org/lxc,https://linuxcontainers.org
 main,lua-lzlib,0.4.3,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub luadist/lzlib; lists 0.4.3,21513,lzlib,https://github.com/LuaDist/lzlib,https://github.com/LuaDist/lzlib
 main,lua-mediator,1.1.2,Jakub Jirutka <jakub@jirutka.cz>,map,GitHub olivine-labs/mediator_lua; lists 1.1.2,380929,mediator_lua,https://github.com/Olivine-Labs/mediator_lua,http://olivinelabs.com/mediator_lua/
 main,lua-resty-lrucache,0.13,Michael Pirogov <vbnet.ru@gmail.com>,map,GitHub openresty/lua-resty-lrucache; lists 0.13,380930,lua-resty-lrucache,https://github.com/openresty/lua-resty-lrucache,https://github.com/openresty/lua-resty-lrucache
-main,lua-say,1.4.1,Jakub Jirutka <jakub@jirutka.cz>,map,mapped by openSUSE; lists 1.4.1,380934,say,https://github.com/lunarmodules/say,https://github.com/Olivine-Labs/say
 main,lua-term,0.08,Jakub Jirutka <jakub@jirutka.cz>,map,GitHub hoelzro/lua-term; lists 0.08,8341,lua-term,https://github.com/hoelzro/lua-term,https://github.com/hoelzro/lua-term
-main,lua5.5,5.5.1,Natanael Copa <ncopa@alpinelinux.org>,map,homepage lua.org; lists 5.5.1,1847,lua,https://www.lua.org,https://www.lua.org/
 main,miniupnpc,2.3.5,Francesco Colista <fcolista@alpinelinux.org>,map,folder miniupnp.free.fr/files; lists 2.3.5,1986,miniupnpc,http://miniupnp.free.fr/files/,http://miniupnp.free.fr
 main,mt-st,1.7,Leonardo Arena <rnalrd@alpinelinux.org>,map,GitHub iustin/mt-st; lists 1.7,341533,mt-st,https://github.com/iustin/mt-st,https://github.com/iustin/mt-st
 main,ncdu,1.22,Achill Gilgenast <achill@achill.org>,map,mapped by Buildroot (+7 more); lists 1.22,6045,ncdu,https://github.com/BratishkaErik/ncdu,https://dev.yorhel.nl/ncdu

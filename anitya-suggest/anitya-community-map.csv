@@ -205,8 +205,6 @@ community,epic5,3.0.3,rubicon <rubicon@mailo.com>,map,folder ftp.epicsol.org/pub
 community,epson-inkjet-printer-escpr,1.8.8,,map,mapped by Fedora (+2 more); lists 1.8.8,374686,epson-inkjet-printer-escpr,https://github.com/vmartins/epson-inkjet-printer-escpr,https://download.ebz.epson.net/dsc/search/01/search/?OSC=LX
 community,epub2txt,2.08,mio <miyopan@e.email>,map,GitHub kevinboone/epub2txt2; lists 2.08,150004,epub2txt,https://github.com/kevinboone/epub2txt2,https://github.com/kevinboone/epub2txt2
 community,epy,2023.6.11,Will Sinatra <wpsinatra@gmail.com>,map,mapped by openSUSE; lists 2023.6.11,384421,epy,https://git.sr.ht/~mcepl/epy,https://github.com/wustho/epy
-community,erlang27,27.3.4.21,Daniel Néri <dne+alpine@mayonnaise.net>,map,GitHub erlang/otp; lists 27.3.4.21,707,erlang,https://www.erlang.org/downloads,https://www.erlang.org/
-community,erlang28,28.5.0.10,Daniel Néri <dne+alpine@mayonnaise.net>,map,GitHub erlang/otp; lists 28.5.0.10,707,erlang,https://www.erlang.org/downloads,https://www.erlang.org/
 community,erofs-utils,1.9.4,Milan P. Stanić <mps@arvanta.net>,map,mapped by Buildroot (+4 more); lists 1.9.4,63188,erofs-utils,https://erofs.docs.kernel.org,https://git.kernel.org/pub/scm/linux/kernel/git/xiang/erofs-utils.git
 community,eventviews,26.08.3,team/kde <bribbers@disroot.org>,map,mapped by Arch Linux (+2 more); lists 26.08.3,8763,KDE Applications,https://download.kde.org/stable/release-service/,https://kontact.kde.org/
 community,evtest,1.36,Timo Teräs <timo.teras@iki.fi>,map,repository gitlab.freedesktop.org/libevdev/evtest; lists 1.36,21347,evtest,https://gitlab.freedesktop.org/libevdev/evtest,https://cgit.freedesktop.org/evtest/
@@ -218,9 +216,6 @@ community,falkon,26.08.3,team/kde <bribbers@disroot.org>,map,mapped by Arch Linu
 community,fast_float,8.4.0,Achill Gilgenast <achill@achill.org>,map,GitHub fastfloat/fast_float; lists 8.4.0,214353,fast_float,https://github.com/fastfloat/fast_float,https://github.com/fastfloat/fast_float
 community,fbgrab,1.5,Will Sinatra <wpsinatra@gmail.com>,map,GitHub gunnarmonell/fbgrab; lists 1.5,14696,fbgrab,https://github.com/GunnarMonell/fbgrab,https://github.com/GunnarMonell/fbgrab
 community,ffcall,2.5,Will Sinatra <wpsinatra@gmail.com>,map,homepage gnu.org/software/libffcall; lists 2.5,7619,libffcall,http://www.gnu.org/software/libffcall/,https://www.gnu.org/software/libffcall
-community,ffmpeg6,6.1.6,Achill Gilgenast <achill@achill.org>,map,homepage ffmpeg.org; lists 6.1.6,5405,ffmpeg,https://www.ffmpeg.org,https://ffmpeg.org/
-community,ffmpeg7,7.1.5,Achill Gilgenast <achill@achill.org>,map,homepage ffmpeg.org; lists 7.1.5,5405,ffmpeg,https://www.ffmpeg.org,https://ffmpeg.org/
-community,ffmpeg8,8.1.3,Achill Gilgenast <achill@achill.org>,map,homepage ffmpeg.org; lists 8.1.3,5405,ffmpeg,https://www.ffmpeg.org,https://ffmpeg.org/
 community,ffmpegthumbnailer,2.2.4,Stuart Cardall <developer@it-offshore.co.uk>,map,GitHub dirkvdb/ffmpegthumbnailer; lists 2.2.4,230661,ffmpegthumbnailer,https://github.com/dirkvdb/ffmpegthumbnailer/,https://github.com/dirkvdb/ffmpegthumbnailer
 community,ffmpegthumbs,26.08.3,team/kde <bribbers@disroot.org>,map,mapped by Arch Linux (+3 more); lists 26.08.3,8763,KDE Applications,https://download.kde.org/stable/release-service/,https://www.kde.org/applications/multimedia/
 community,ffuf,2.1.0,Patrycja Rosa <alpine@ptrcnull.me>,map,GitHub ffuf/ffuf; lists 2.1.0,242782,ffuf,https://github.com/ffuf/ffuf,https://github.com/ffuf/ffuf
@@ -253,7 +248,6 @@ community,fscrypt,0.3.6,,map,GitHub google/fscrypt; lists 0.3.6,194605,fscrypt,h
 community,ftgl,2.4.0,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub frankheckenbach/ftgl; lists 2.4.0,229380,ftgl,https://github.com/frankheckenbach/ftgl/,https://github.com/frankheckenbach/ftgl
 community,fwupd-efi,1.9,Achill Gilgenast <achill@achill.org>,map,GitHub fwupd/fwupd-efi; lists 1.9,326081,fwupd-efi,https://github.com/fwupd/fwupd-efi,https://github.com/fwupd/fwupd-efi
 community,fx,40.0.2,omni <omni+alpine@hack.org>,map,GitHub antonmedv/fx; lists 40.0.2,180772,fx,https://fx.wtf/,https://github.com/antonmedv/fx
-community,galera,26.4.13,Jake Buchholz Göktürk <tomalok@gmail.com>,map,mapped by Arch Linux (+2 more); lists 26.4.13,9068,galera,https://mariadb.com/docs/galera-cluster,https://galeracluster.com
 community,gccmakedep,1.0.5,Francesco Colista <fcolista@alpinelinux.org>,map,mapped by Mageia (+2 more); lists 1.0.5,383973,gccmakedep,https://xorg.freedesktop.org/,https://gitlab.freedesktop.org/xorg/util/gccmakedep
 community,gdmd,0.1.0,Jingyun Hua <huajingyun@loongson.cn>,map,GitHub d-programming-gdc/gdmd; Alpine is behind (Anitya: script-0.26.0),372437,gdmd,https://github.com/D-Programming-GDC/gdmd,https://github.com/D-Programming-GDC/gdmd
 community,gdu,6.0.0,Kevin Daudt <kdaudt@alpinelinux.org>,map,GitHub dundee/gdu; lists 6.0.0,141586,gdu,https://github.com/dundee/gdu,https://github.com/dundee/gdu
@@ -335,7 +329,6 @@ community,hyperrogue,13.1q,Joshua Murphy <joshuamurphy@posteo.net>,map,GitHub ze
 community,hyprland-qtutils,0.1.5,Jean-Louis Fuchs <safe.pen2857@rhizoome.ch>,map,GitHub hyprwm/hyprland-qtutils; lists 0.1.5,382559,hyprland-qtutils,https://github.com/hyprwm/hyprland-qtutils,https://github.com/hyprwm/hyprland-qtutils
 community,iaito,6.2.6,omni <omni+alpine@hack.org>,map,GitHub radareorg/iaito; lists 6.2.6,192148,iaito,https://github.com/radareorg/iaito,https://www.radare.org/n/iaito.html
 community,ibus-anthy,1.5.18,mio <miyopan@e.email>,map,GitHub ibus/ibus-anthy; lists 1.5.18,228879,ibus-anthy,http://wiki.github.com/fujiwarat/ibus-anthy/,https://github.com/ibus/ibus-anthy
-community,ibus-hangul,1.5.5,mio <miyopan@e.email>,map,mapped by AOSC OS (+4 more); lists 1.5.5,228882,ibus-hangul,https://github.com/choehwanjin/ibus-hangul/,https://github.com/libhangul/ibus-hangul
 community,ices,2.0.3,Francesco Colista <fcolista@alpinelinux.org>,map,folder downloads.xiph.org/releases/ices; lists 2.0.3,384077,ices,https://www.icecast.org/ices/,https://icecast.org/ices/
 community,icinga-php-library,1.2.2,Francesco Colista <fcolista@alpinelinux.org>,map,GitHub icinga/icinga-php-library; lists 1.2.2,389642,icinga-php-library,https://github.com/Icinga/icinga-php-library,https://github.com/Icinga/icinga-php-library
 community,icinga-php-thirdparty,1.1.0,Francesco Colista <fcolista@alpinelinux.org>,map,GitHub icinga/icinga-php-thirdparty; lists 1.1.0,389644,icinga-php-thirdparty,https://github.com/Icinga/icinga-php-thirdparty,https://github.com/Icinga/icinga-php-thirdparty
@@ -726,7 +719,6 @@ community,linux-lts6.18,6.18.68,omni <omni+alpine@hack.org>,map,homepage kernel.
 community,linuxconsoletools,1.8.1,Natanael Copa <ncopa@alpinelinux.org>,map,Sourceforge linuxconsole; lists 1.8.1,1827,linuxconsoletools,http://sourceforge.net/projects/linuxconsole,https://sourceforge.net/projects/linuxconsole/
 community,litecli,1.17.1,Hoang Nguyen <folliekazetani@protonmail.com>,map,GitHub dbcli/litecli; lists 1.17.1,32825,litecli,pypi,https://litecli.com/
 community,live-media,2026.06.24,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Solus; lists 2026.06.24,12414,live555,http://www.live555.com,http://live555.com/liveMedia
-community,llvm18,18.1.8,Achill Gilgenast <achill@achill.org>,map,GitHub llvm/llvm-project; lists 18.1.8,1830,llvm,https://llvm.org,https://llvm.org/
 community,logisim-evolution,4.0.0,Cowington Post <cowingtonpost@gmail.com>,map,GitHub logisim-evolution/logisim-evolution; lists 4.0.0,155486,logisim-evolution,https://github.com/logisim-evolution/logisim-evolution,https://github.com/logisim-evolution/logisim-evolution
 community,lokalize,26.08.3,team/kde <bribbers@disroot.org>,map,mapped by Mageia (+2 more); lists 26.08.3,8763,KDE Applications,https://download.kde.org/stable/release-service/,https://apps.kde.org/lokalize/
 community,love,11.5,Will Sinatra <wpsinatra@gmail.com>,map,GitHub love2d/love; lists 11.5,12269,love,https://love2d.org/,https://love2d.org
@@ -739,7 +731,6 @@ community,lua-lsqlite3,0.9.6,Will Sinatra <wpsinatra@gmail.com>,map,homepage lua
 community,lua-luautf8,0.3.0,Alex Dowad <alexinbeijing@gmail.com>,map,GitHub starwing/luautf8; lists 0.3.0,380928,luautf8,https://github.com/starwing/luautf8,https://github.com/starwing/luautf8
 community,lua-unbound,1.0.0,Sam Whited <sam@samwhited.com>,map,folder code.zash.se/dl/luaunbound; lists 1.0.0,141626,lua-unbound,https://www.zash.se/luaunbound.html,https://www.zash.se/luaunbound.html
 community,luakit,2.4.0,Clayton Craft <clayton@craftyguy.net>,map,GitHub luakit/luakit; lists 2.4.0,21752,luakit,https://luakit.github.io/,https://luakit.github.io/
-community,luau,0.729,Rob Blanckaert <basicer@gmail.com>,map,mapped by Fedora; lists 0.729,367118,luau,https://luau-lang.org/,https://github.com/luau-lang/luau
 community,lzbench,2.2,Oleg Titov <oleg.titov@gmail.com>,map,GitHub inikep/lzbench; lists 2.2,235392,lzbench,https://github.com/inikep/lzbench,https://github.com/inikep/lzbench
 community,lzfse,1.0,Milan P. Stanić <mps@arvanta.net>,map,GitHub lzfse/lzfse; lists 1.0,368865,lzfse,https://github.com/lzfse/lzfse,https://github.com/lzfse/lzfse
 community,lzlib,1.16,Jingyun Hua <huajingyun@loongson.cn>,map,homepage nongnu.org/lzip/lzlib.html; lists 1.16,229544,lzlib,https://www.nongnu.org/lzip/lzlib.html,https://www.nongnu.org/lzip/lzlib.html
@@ -749,7 +740,6 @@ community,mailcommon,26.08.3,team/kde <bribbers@disroot.org>,map,mapped by Magei
 community,mailimporter,26.08.3,team/kde <bribbers@disroot.org>,map,mapped by Mageia (+2 more); lists 26.08.3,8763,KDE Applications,https://download.kde.org/stable/release-service/,https://kontact.kde.org/
 community,mandown,1.1.1,Michał Polański <michal@polanski.me>,map,repository gitlab.com/kornelski/mandown; lists 1.1.1,386016,mandown,https://gitlab.com/kornelski/mandown,https://gitlab.com/kornelski/mandown
 community,mangowm,0.19.13,omni <omni+alpine@hack.org>,map,GitHub mangowm/mango; lists 0.19.13,388010,mango,https://github.com/mangowm/mango,https://mangowm.github.io/
-community,manuals,50.1,Achill Gilgenast <achill@achill.org>,map,mapped by openSUSE; lists 50.1,383750,manuals,https://gitlab.gnome.org/GNOME/manuals,https://gitlab.gnome.org/chergert/manuals
 community,mapserver,8.6.7,Holger Jaekel <holger.jaekel@gmx.de>,map,homepage mapserver.org; lists 8.6.7,11722,mapserver,http://mapserver.org/,https://mapserver.org/
 community,marble,26.08.3,team/kde <bribbers@disroot.org>,map,KDE marble; lists 26.08.3,236334,marble,https://invent.kde.org/education/marble,https://marble.kde.org
 community,markdown-oxide,0.25.10,Matthias Ahouansou <matthias@ahouansou.cz>,map,GitHub feel-ix-343/markdown-oxide; lists 0.25.10,380951,markdown-oxide,https://github.com/Feel-ix-343/markdown-oxide,https://oxide.md
@@ -774,10 +764,7 @@ community,mate-terminal,1.28.1,Alan Lacerda <alacerda@alpinelinux.org>,map,mappe
 community,mate-tweak,22.10.0,Roberto Oliveira <robertoguimaraes8@gmail.com>,map,GitHub ubuntu-mate/mate-tweak; lists 22.10.0,230627,mate-tweak,https://github.com/ubuntu-mate/mate-tweak/,https://github.com/ubuntu-mate/mate-tweak
 community,mate-utils,1.28.0,Alan Lacerda <alacerda@alpinelinux.org>,map,mapped by AOSC OS (+3 more); lists 1.28.0,230630,mate-utils,https://mate-desktop.org/,https://github.com/mate-desktop/mate-utils
 community,matterbridge,1.26.0,Konstantin Kulikov <k.kulikov2@gmail.com>,map,GitHub 42wim/matterbridge; lists 1.26.0,379276,matterbridge,https://github.com/42wim/matterbridge,https://github.com/42wim/matterbridge
-community,mbedtls2,2.28.10,Natanael Copa <ncopa@alpinelinux.org>,map,homepage trustedfirmware.org/projects/mbed-tls; lists 2.28.10,13824,mbedtls,https://www.trustedfirmware.org/projects/mbed-tls/,https://www.trustedfirmware.org/projects/mbed-tls/
-community,mbedtls3,3.6.8,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub mbed-tls/mbedtls; lists 3.6.8,13824,mbedtls,https://www.trustedfirmware.org/projects/mbed-tls/,https://www.trustedfirmware.org/projects/mbed-tls/
 community,md4qt,5.4.4,team/kde <bribbers@disroot.org>,map,KDE md4qt; lists 5.4.4,393572,md4qt,https://api.kde.org/md4qt-index.html,https://invent.kde.org/libraries/md4qt
-community,mdbtools,1.0.1,Holger Jaekel <holger.jaekel@gmx.de>,map,mapped by AOSC OS (+3 more); lists 1.0.1,226961,mdbtools,https://github.com/brianb/mdbtools/,https://github.com/mdbtools/mdbtools
 community,mdns-scan,0.5,Michał Polański <michal@polanski.me>,map,mapped by Fedora (+1 more); lists 0.5,234992,mdns-scan,https://github.com/alteholz/mdns-scan/,https://0pointer.de/lennart/projects/mdns-scan/
 community,mdp,1.0.19,mio <miyopan@e.email>,map,GitHub visit1985/mdp; lists 1.0.19,227347,mdp,https://github.com/visit1985/mdp/,https://github.com/visit1985/mdp
 community,mednafen,1.32.1,Will Sinatra <wpsinatra@gmail.com>,map,homepage mednafen.github.io; lists 1.32.1,12273,mednafen,https://mednafen.github.io,https://mednafen.github.io/
@@ -790,7 +777,6 @@ community,messagelib,26.08.3,team/kde <bribbers@disroot.org>,map,mapped by Magei
 community,metalog,20260902,Milan P. Stanić <mps@arvanta.net>,map,GitHub hvisage/metalog; lists 20260902,393708,metalog,https://github.com/hvisage/metalog,https://github.com/hvisage/metalog
 community,miller,6.16.0,DWwanghao <wanghao03@loongson.cn>,map,mapped by Debian (+2 more); lists 6.16.0,20574,miller,http://johnkerl.org/miller/doc/,https://miller.readthedocs.io/
 community,milou,6.8.4,team/kde <bribbers@disroot.org>,map,mapped by Mageia (+1 more); lists 6.8.4,8761,KDE Plasma Desktop,https://kde.org/plasma-desktop/,https://kde.org/plasma-desktop/
-community,mimalloc3,3.6.1,Andy Postnikov <apostnikov@gmail.com>,map,GitHub microsoft/mimalloc; lists 3.6.1,233872,mimalloc,https://github.com/microsoft/mimalloc,https://github.com/microsoft/mimalloc
 community,mimetreeparser,26.08.3,team/kde <bribbers@disroot.org>,map,mapped by Mageia (+2 more); lists 26.08.3,8763,KDE Applications,https://download.kde.org/stable/release-service/,https://community.kde.org/Frameworks
 community,mimir,3.2.7,Guy Godfroy <guy.godfroy@gugod.fr>,map,GitHub grafana/mimir; lists 3.2.7,373623,Mimir,https://grafana.com/oss/mimir/,https://github.com/grafana/mimir
 community,mingw-w64-binutils,2.45.1,Simon Zeni <simon@bl4ckb0ne.ca>,map,GNU project binutils; lists 2.45.1,7981,binutils,https://www.gnu.org/software/binutils/,https://www.gnu.org/software/binutils
@@ -831,11 +817,9 @@ community,netcdf-cxx4,4.3.1,Holger Jaekel <holger.jaekel@gmx.de>,map,GitHub unid
 community,netcdf-fortran,4.6.4,Holger Jaekel <holger.jaekel@gmx.de>,map,GitHub unidata/netcdf-fortran; lists 4.6.4,13547,netCDF-Fortran,https://github.com/Unidata/netcdf-fortran/,https://www.unidata.ucar.edu/software/netcdf/
 community,netifrc,0.7.14,,map,cgit gitweb.gentoo.org/proj/netifrc; lists 0.7.14,21917,netifrc,https://gitweb.gentoo.org/proj/netifrc.git,https://gitweb.gentoo.org/proj/netifrc.git/
 community,network-manager-applet,1.36.0,Natanael Copa <ncopa@alpinelinux.org>,map,GNOME network-manager-applet; lists 1.36.0,198502,network-manager-applet,https://download.gnome.org/sources/network-manager-applet/,https://gitlab.gnome.org/GNOME/network-manager-applet
-community,networkmanager-l2tp,1.52.4,Will Sinatra <wpsinatra@gmail.com>,map,mapped by Fedora (+3 more); lists 1.52.4,10788,network-manager-l2tp,https://github.com/nm-l2tp/network-manager-l2tp,https://github.com/nm-l2tp/NetworkManager-l2tp
 community,networkmanager-openconnect,1.2.10,Randall Bilby <ramzypro@gmail.com>,map,mapped by AOSC OS (+4 more); lists 1.2.10,230978,NetworkManager-openconnect,https://gitlab.gnome.org/GNOME/NetworkManager-openconnect,https://networkmanager.dev/docs/vpn/
 community,networkmanager-qt,6.32.0,team/kde <bribbers@disroot.org>,map,mapped by Mageia; lists 6.32.0,8762,KDE Frameworks,https://develop.kde.org/products/frameworks/,https://community.kde.org/Frameworks
 community,nftlb,1.0.9,Jakub Jirutka <jakub@jirutka.cz>,map,GitHub relianoid/nftlb; lists 1.0.9,243041,nftlb,https://github.com/relianoid/nftlb,https://github.com/relianoid/nftlb
-community,niaaml-gui,0.4.3,"Iztok Fister, Jr. <iztok@iztok-jr-fister.eu>",map,mapped by Fedora; lists 0.4.3,239334,NiaAML-GUI,https://github.com/lukapecnik/NiaAML-GUI,https://github.com/firefly-cpp/NiaAML-GUI
 community,nickle,2.108,Wen Heping <wenhepingalpine@sohu.com>,map,folder nickle.org/release; lists 2.108,2085,nickle,http://nickle.org/release/,https://nickle.org/
 community,node-lightningcss,1.33.0,Hugo Osvaldo Barrera <hugo@whynothugo.nl>,map,GitHub parcel-bundler/lightningcss; lists 1.33.0,393332,lightningcss,npm,https://lightningcss.dev/
 community,node-tailwindcss-oxide,4.3.3,Hugo Osvaldo Barrera <hugo@whynothugo.nl>,map,homepage tailwindcss.com; lists 4.3.3,393490,tailwindcss,npm,https://tailwindcss.com/
@@ -872,20 +856,16 @@ community,ocaml-camlzip,1.13,,map,GitHub xavierleroy/camlzip; Alpine is behind (
 community,ocaml-cmdliner,1.1.1,,map,homepage erratique.ch/software/cmdliner; lists 1.1.1,16583,Cmdliner,http://erratique.ch/software/cmdliner,https://erratique.ch/software/cmdliner
 community,ocaml-compiler-libs-repackaged,0.12.4,,map,GitHub janestreet/ocaml-compiler-libs; lists 0.12.4,98372,ocaml-compiler-libs,https://github.com/janestreet/ocaml-compiler-libs,https://github.com/janestreet/ocaml-compiler-libs
 community,ocaml-csexp,1.5.1,rubicon <rubicon@mailo.com>,map,GitHub ocaml-dune/csexp; lists 1.5.1,134934,csexp,https://github.com/ocaml-dune/csexp,https://github.com/ocaml-dune/csexp
-community,ocaml-ctypes,0.20.1,,map,mapped by Cygwin (+4 more); lists 0.20.1,16704,ocaml-ctypes,https://github.com/yallop/ocaml-ctypes,https://github.com/ocamllabs/ocaml-ctypes
 community,ocaml-curses,1.0.10,,map,GitHub mbacarella/curses; lists 1.0.10,382831,ocaml-curses,https://github.com/mbacarella/curses,https://github.com/mbacarella/curses
 community,ocaml-easy-format,1.3.4,,map,GitHub ocaml-community/easy-format; lists 1.3.4,2521,easy-format,https://github.com/mjambon/easy-format,https://mjambon.github.io/mjambon2016/easy-format.html
 community,ocaml-fileutils,0.6.4,,map,GitHub gildor478/ocaml-fileutils; lists 0.6.4,393936,ocaml-fileutils,https://github.com/gildor478/ocaml-fileutils,https://github.com/gildor478/ocaml-fileutils
 community,ocaml-fmt,0.9.0,,map,homepage erratique.ch/software/fmt; lists 0.9.0,63826,fmt,https://erratique.ch/software/fmt,https://erratique.ch/software/fmt
 community,ocaml-fpath,0.7.3,,map,homepage erratique.ch/software/fpath; lists 0.7.3,63832,fpath,https://erratique.ch/software/fpath,https://erratique.ch/software/fpath
 community,ocaml-gettext,0.4.2,,map,GitHub gildor478/ocaml-gettext; lists 0.4.2,379584,ocaml-gettext,https://github.com/gildor478/ocaml-gettext,https://github.com/gildor478/ocaml-gettext
-community,ocaml-integers,0.7.0,,map,mapped by Cygwin (+4 more); lists 0.7.0,16707,ocaml-integers,https://github.com/yallop/ocaml-integers,https://github.com/ocamllabs/ocaml-integers
 community,ocaml-jsonm,1.0.2,,map,homepage erratique.ch/software/jsonm; lists 1.0.2,373451,jsonm,https://erratique.ch/software/jsonm,https://erratique.ch/software/jsonm
 community,ocaml-lablgtk3,3.1.2,,map,GitHub garrigue/lablgtk; lists 3.1.2,16990,lablgtk,http://lablgtk.forge.ocamlcore.org/,https://github.com/garrigue/lablgtk
 community,ocaml-libvirt,0.6.1.7,,map,repository gitlab.com/libvirt/libvirt-ocaml; lists 0.6.1.7,16722,ocaml-libvirt,https://libvirt.org/ocaml/,https://libvirt.org/ocaml/
 community,ocaml-logs,0.7.0,,map,homepage erratique.ch/software/logs; lists 0.7.0,241664,logs,https://erratique.ch/software/logs,https://erratique.ch/software/logs
-community,ocaml-lwt_log,1.1.1,,map,mapped by Mageia; lists 1.1.1,379588,lwt_log,https://github.com/aantron/lwt_log,https://github.com/ocsigen/lwt_log
-community,ocaml-lwt_ssl,1.2.0,,map,mapped by Mageia; lists 1.2.0,389073,lwt_ssl,https://github.com/aantron/lwt_ssl,https://github.com/ocsigen/lwt_ssl
 community,ocaml-markup,1.0.3,,map,GitHub aantron/markup.ml; lists 1.0.3,63833,markup.ml,http://aantron.github.io/markup.ml/,https://aantron.github.io/markup.ml
 community,ocaml-menhir,20220210,,map,homepage gallium.inria.fr/~fpottier/menhir; lists 20220210,7737,menhir,http://gallium.inria.fr/~fpottier/menhir/,http://gallium.inria.fr/~fpottier/menhir/
 community,ocaml-mew,0.1.0,,map,GitHub kandu/mew; lists 0.1.0,103580,mew,https://github.com/kandu/mew,https://github.com/kandu/mew
@@ -2158,7 +2138,6 @@ community,sdl2_pango,2.1.5,Thomas Kienlen <kommander@laposte.net>,map,GitHub mar
 community,semodule-utils,3.11,Achill Gilgenast <achill@achill.org>,map,mapped by Buildroot; lists 3.11,1717,libselinux,https://github.com/selinuxproject,https://github.com/SELinuxProject/
 community,sequoia-sqv,1.5.0,Simon Rupf <simon@rupf.net>,map,mapped by openSUSE; lists 1.5.0,191618,sequoia-sqv,crates.io,https://sequoia-pgp.org/
 community,sessreg,1.1.4,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Fedora (+2 more); lists 1.1.4,15040,xorg-sessreg,http://xorg.freedesktop.org/,https://wiki.freedesktop.org/xorg/
-community,sfcgal,2.3.0,Holger Jaekel <holger.jaekel@gmx.de>,map,mapped by Fedora (+1 more); lists 2.3.0,236494,SFCGAL,https://gitlab.com/Oslandia/SFCGAL,https://sfcgal.gitlab.io/SFCGAL/index.html
 community,sfml,2.6.1,Daniel Sabogal <dsabogalcc@gmail.com>,map,GitHub sfml/sfml; lists 2.6.1,12315,sfml,http://www.sfml-dev.org,https://www.sfml-dev.org/
 community,shadowsocks-rust,1.25.0,omni <omni+alpine@hack.org>,map,GitHub shadowsocks/shadowsocks-rust; lists 1.25.0,230992,shadowsocks-rust,https://github.com/shadowsocks/shadowsocks-rust/,https://github.com/shadowsocks/shadowsocks-rust
 community,shairport-sync,5.5.1,Patrycja Rosa <alpine@ptrcnull.me>,map,GitHub mikebrady/shairport-sync; lists 5.5.1,21384,shairport-sync,https://github.com/mikebrady/shairport-sync,https://github.com/mikebrady/shairport-sync
@@ -2204,7 +2183,6 @@ community,step-cli,0.31.0,Wolfgang Fischer <wdev@posteo.org>,map,GitHub smallste
 community,stevia,0.59.0,team/phosh <newbyte@postmarketos.org>,map,repository gitlab.gnome.org/world/phosh/stevia; lists 0.59.0,386153,stevia,https://gitlab.gnome.org/World/Phosh/stevia,https://gitlab.gnome.org/World/Phosh/stevia
 community,stlink,1.8.0,Sören Tempel <soeren+alpine@soeren-tempel.net>,map,GitHub stlink-org/stlink; lists 1.8.0,379794,stlink,https://github.com/stlink-org/stlink,https://github.com/stlink-org/stlink
 community,stm32flash,0.7,Clayton Craft <clayton@craftyguy.net>,map,mapped by AOSC OS (+3 more); lists 0.7,227276,stm32flash,https://sourceforge.net/p/stm32flash/wiki/Home/,https://sourceforge.net/p/stm32flash/wiki/Home/
-community,stoken,0.93,Francesco Colista <fcolista@alpinelinux.org>,map,mapped by Fedora (+2 more); lists 0.93,10361,stoken,https://github.com/stoken-dev/stoken,https://github.com/cernekee/stoken
 community,sunxi-tools,1.4.2,Will Sinatra <wpsinatra@gmail.com>,map,GitHub linux-sunxi/sunxi-tools; lists 1.4.2,16291,sunxi-tools,https://github.com/linux-sunxi/sunxi-tools,https://github.com/linux-sunxi/sunxi-tools
 community,superlu,7.0.1,Holger Jaekel <holger.jaekel@gmx.de>,map,GitHub xiaoyeli/superlu; lists 7.0.1,236233,SuperLU,https://portal.nersc.gov/project/sparse/superlu/,https://portal.nersc.gov/project/sparse/superlu/
 community,surgescript,0.5.6.1,David Demelier <markand@malikania.fr>,map,GitHub alemart/surgescript; lists 0.5.6.1,235403,surgescript,https://github.com/alemart/surgescript,https://docs.opensurge2d.org
@@ -2279,7 +2257,6 @@ community,unshield,1.6.2,Clayton Craft <clayton@craftyguy.net>,map,GitHub twogoo
 community,usbguard-notifier,0.1.1,omni <omni+alpine@hack.org>,map,mapped by Fedora; lists 0.1.1,133781,USBGuard Notifier,https://github.com/Cropi/usbguard-notifier,https://github.com/Cropi/usbguard-notifier
 community,uutils,0.13.0,omni <omni+alpine@hack.org>,map,mapped by stagex; lists 0.13.0,320599,uutils-coreutils,https://github.com/uutils/coreutils,https://uutils.github.io/coreutils/
 community,uvicorn,0.55.0,Michał Polański <michal@polanski.me>,map,mapped by Arch Linux; lists 0.55.0,28526,uvicorn,pypi,https://www.uvicorn.dev/
-community,vala-language-server,0.48.7,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Fedora (+1 more); lists 0.48.7,242051,vala-language-server,https://github.com/Prince781/vala-language-server,https://github.com/vala-lang/vala-language-server
 community,vala-lint,0_git20260904,Natanael Copa <ncopa@alpinelinux.org>,map,"GitHub vala-lang/vala-lint; Anitya's newest is 0.1.0, not 0_git20260904: its version check needs a look",388499,vala-lint,https://github.com/vala-lang/vala-lint,https://github.com/vala-lang/vala-lint
 community,vali,0.1.1,Achill Gilgenast <achill@achill.org>,map,repository gitlab.freedesktop.org/emersion/vali; lists 0.1.1,388247,vali,https://gitlab.freedesktop.org/emersion/vali,https://gitlab.freedesktop.org/emersion/vali
 community,vamp-sdk,2.10.0,Patrycja Rosa <alpine@ptrcnull.me>,map,homepage vamp-plugins.org/develop.html; lists 2.10.0,5066,vamp-plugin-sdk,http://www.vamp-plugins.org/develop.html,https://vamp-plugins.org/develop.html
@@ -2296,18 +2273,15 @@ community,vimb,4.0.0,,map,GitHub fanglingsu/vimb; lists 4.0.0,371152,vimb,https:
 community,vimiv,0.9.1,David Demelier <markand@malikania.fr>,map,GitHub karlch/vimiv; lists 0.9.1,16321,vimiv,https://github.com/karlch/vimiv,https://github.com/karlch/vimiv
 community,vimiv-qt,0.9.0,David Demelier <markand@malikania.fr>,map,mapped by Fedora; lists 0.9.0,36557,vimiv,pypi,https://github.com/karlch/vimiv-qt
 community,vinegar,1.9.3,Matthias Ahouansou <matthias@ahouansou.cz>,map,GitHub vinegarhq/vinegar; lists 1.9.3,391156,vinegar,https://github.com/vinegarhq/vinegar,https://vinegarhq.org
-community,vint,0.3.21,Keith Maxwell <keith.maxwell@gmail.com>,map,mapped by Fedora; lists 0.3.21,16197,vint,https://github.com/Kuniwak/vint,https://github.com/Vimjas/vint
 community,vorbisgain,0.37,Bart Ribbers <bribbers@disroot.org>,map,folder sjeng.org/ftp/vorbis; lists 0.37,10256,vorbisgain,https://sjeng.org/vorbisgain.html,https://sjeng.org/vorbisgain.html
 community,vosk-api,0.3.50,John Gebbie <me@johngebbie.com>,map,GitHub alphacep/vosk-api; lists 0.3.50,377491,vosk-api,https://alphacephei.com/vosk,https://alphacephei.com/vosk
 community,vouch-proxy,0.40.0,Leonardo Arena <rnalrd@alpinelinux.org>,map,GitHub vouch/vouch-proxy; lists 0.40.0,370670,vouch-proxy,https://github.com/vouch/vouch-proxy,https://github.com/vouch/vouch-proxy
-community,vpnc,0.5.3,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Arch Linux (+7 more); lists 0.5.3,15955,vpnc,https://www.unix-ag.uni-kl.de/~massar/vpnc/,https://github.com/streambinder/vpnc
 community,vulkan-utility-libraries,1.4.360,Simon Zeni <simon@bl4ckb0ne.ca>,map,GitHub khronosgroup/vulkan-utility-libraries; lists 1.4.360,370173,vulkan-utility-libraries,https://github.com/KhronosGroup/Vulkan-Utility-Libraries,https://github.com/KhronosGroup/Vulkan-Utility-Libraries
 community,wakeonlan,0.50,Robin Candau <robincandau@mailbox.org>,map,GitHub jpoliv/wakeonlan; lists 0.50,391566,wakeonlan,https://github.com/jpoliv/wakeonlan,https://github.com/jpoliv/wakeonlan
 community,waycheck,1.7.0,Peter Shkenev <santurysim@gmail.com>,map,repository gitlab.freedesktop.org/serebit/waycheck; lists 1.7.0,369363,waycheck,https://gitlab.freedesktop.org/serebit/waycheck,https://gitlab.freedesktop.org/serebit/waycheck
 community,waylandpp,1.0.0,Bart Ribbers <bribbers@disroot.org>,map,GitHub nilsbrause/waylandpp; lists 1.0.0,16969,waylandpp,https://github.com/NilsBrause/waylandpp/,https://github.com/NilsBrause/waylandpp
 community,wdisplays,1.3.0,Michał Polański <michal@polanski.me>,map,GitHub artizirk/wdisplays; lists 1.3.0,137708,wdisplays,https://github.com/artizirk/wdisplays,https://github.com/artizirk/wdisplays
 community,webhook,2.8.3,Andy Hawkins <andy@gently.org.uk>,map,GitHub adnanh/webhook; lists 2.8.3,389096,webhook,https://github.com/adnanh/webhook/,https://github.com/adnanh/webhook
-community,webrtc-audio-processing-2,2.1,Clayton Craft <clayton@craftyguy.net>,map,repository gitlab.freedesktop.org/pulseaudio/webrtc-audio-processing; lists 2.1,15929,webrtc-audio-processing,https://gitlab.freedesktop.org/pulseaudio/webrtc-audio-processing,https://www.freedesktop.org/software/pulseaudio/webrtc-audio-processing/
 community,websocket++,0.8.2,prspkt <prspkt@protonmail.com>,map,GitHub zaphoyd/websocketpp; lists 0.8.2,15388,websocketpp,https://www.zaphoyd.com/websocketpp,https://github.com/zaphoyd/websocketpp
 community,websockify,0.13.0,,map,GitHub novnc/websockify; lists 0.13.0,13250,websockify,https://github.com/novnc/websockify,https://github.com/novnc/websockify
 community,weechat-matrix,0.3.0_git20230723,Clayton Craft <clayton@craftyguy.net>,map,GitHub poljar/weechat-matrix; lists 0.3.0_git20230723,89351,weechat-matrix,https://github.com/poljar/weechat-matrix,https://github.com/poljar/weechat-matrix
