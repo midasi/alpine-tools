@@ -1,0 +1,176 @@
+repo,origin,pkgver,maintainer,suggestion,reason,project_id,project,ecosystem,homepage
+main,apache-mod-fcgid,2.3.9,Patrycja Rosa <alpine@ptrcnull.me>,map,folder apache.org/dist/httpd/mod_fcgid; lists 2.3.9,13295,mod_fcgid,http://httpd.apache.org/mod_fcgid/,https://httpd.apache.org/mod_fcgid/
+main,argtable2,2.13,mio <miyopan@e.email>,map,mapped by LibreELEC (+1 more); lists 2.13,17666,argtable,http://argtable.sourceforge.net/,https://argtable.sourceforge.io/
+main,boost1.84,1.84.0,Natanael Copa <ncopa@alpinelinux.org>,map,homepage boost.org; lists 1.84.0,6845,boost,https://www.boost.org,https://www.boost.org/
+main,clang20,20.1.8,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub llvm/llvm-project; lists 20.1.8,11811,clang,https://www.llvm.org,https://llvm.org/
+main,clang21,21.1.8,Achill Gilgenast <achill@achill.org>,map,GitHub llvm/llvm-project; lists 21.1.8,11811,clang,https://www.llvm.org,https://llvm.org/
+main,clang22,22.1.8,Achill Gilgenast <achill@achill.org>,map,GitHub llvm/llvm-project; lists 22.1.8,11811,clang,https://www.llvm.org,https://llvm.org/
+main,clang23,23.1.7,Aelin <aelin@nura.eco>,map,GitHub llvm/llvm-project; lists 23.1.7,11811,clang,https://www.llvm.org,https://llvm.org/
+main,cramfs,1.1,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Buildroot (+1 more); lists 1.1,21408,cramfs-tools,https://github.com/npitre/cramfs-tools,https://sourceforge.net/projects/cramfs/
+main,cunit,2.1.3,Francesco Colista <fcolista@alpinelinux.org>,map,mapped by Arch Linux (+3 more); lists 2.1.3,379,CUnit,http://sourceforge.net/projects/cunit/,https://cunit.sourceforge.net/
+main,cutter,1.04,Michael Mason <ms13sp@gmail.com>,map,homepage digitage.co.uk/digitage/software/linux-security/cutter; lists 1.04,16425,cutter,http://www.digitage.co.uk/digitage/software/linux-security/cutter,http://www.digitage.co.uk/digitage/software/linux-security/cutter
+main,cvechecker,4.0,Francesco Colista <fcolista@alpinelinux.org>,map,"GitHub sjvermeu/cvechecker; Anitya's newest is 3.9, not 4.0: its version check needs a look",15634,cvechecker,https://github.com/sjvermeu/cvechecker,https://github.com/sjvermeu/cvechecker/wiki
+main,daq,3.0.29,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub snort3/libdaq; lists 3.0.29,13264,daq,http://www.snort.org/,https://www.snort.org/
+main,datefudge,1.24,Simon Frankenberger <simon-alpine@fraho.eu>,map,name datefudge on packages.debian.org; lists 1.24,397,datefudge,http://packages.debian.org/testing/datefudge,https://packages.debian.org/sid/datefudge
+main,debian-archive-keyring,2025.1,Achill Gilgenast <achill@achill.org>,map,mapped by openSUSE; lists 2025.1,388915,debian-archive-keyring,https://salsa.debian.org/release-team/debian-archive-keyring,https://packages.debian.org/sid/debian-archive-keyring
+main,debian-devscripts,2.26.5,qaqland <qaq@qaq.land>,map,homepage tracker.debian.org/pkg/devscripts; lists 2.26.5,5419,devscripts,https://tracker.debian.org/pkg/devscripts,https://tracker.debian.org/pkg/devscripts
+main,docbook2x,0.8.8,pkgname=docbook2x,map,homepage docbook2x.sourceforge.net; lists 0.8.8,246845,docbook2X,http://docbook2x.sourceforge.net/,https://docbook2x.sourceforge.net/
+main,ecl,24.5.10,Jingyun Hua <huajingyun@loongson.cn>,map,mapped by Arch Linux (+1 more); lists 24.5.10,652,ecls,https://common-lisp.net/project/ecl/,https://ecl.common-lisp.dev/
+main,ed,1.22.6,Sören Tempel <soeren+alpine@soeren-tempel.net>,map,GNU project ed; lists 1.22.6,659,ed,http://www.gnu.org/software/ed/,https://www.gnu.org/software/ed/
+main,eventlog,0.2.13,Francesco Colista <fcolista@alpinelinux.org>,map,mapped by Buildroot (+3 more); lists 0.2.13,14684,eventlog,http://www.balabit.com/network-security/syslog-ng/opensource-logging-system,https://github.com/balabit/eventlog
+main,fcgi,2.4.6,Carlo Landmeter <clandmeter@alpinelinux.org>,map,GitHub fastcgi-archives/fcgi2; lists 2.4.6,59392,fcgi2,https://github.com/FastCGI-Archives/fcgi2,https://github.com/FastCGI-Archives/fcgi2
+main,fcgiwrap,1.1.0,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub gnosek/fcgiwrap; lists 1.1.0,21429,fcgiwrap,https://github.com/gnosek/fcgiwrap,https://github.com/gnosek/fcgiwrap
+main,font-terminus,4.49.1,Sören Tempel <soeren+alpine@soeren-tempel.net>,map,Sourceforge terminus-font; lists 4.49.1,4952,terminus-font,http://sourceforge.net/projects/terminus-font,https://terminus-font.sourceforge.net/
+main,font-vollkorn,4.105,Sören Tempel <soeren+alpine@soeren-tempel.net>,map,homepage vollkorn-typeface.com; lists 4.105,16576,vollkorn,http://vollkorn-typeface.com,http://vollkorn-typeface.com/
+main,fstrm,0.6.1,Patrycja Rosa <alpine@ptrcnull.me>,map,GitHub farsightsec/fstrm; lists 0.6.1,5443,fstrm,https://github.com/farsightsec/fstrm,https://github.com/farsightsec/fstrm
+main,gensio,2.8.14,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub cminyard/gensio; lists 2.8.14,67634,gensio,https://github.com/cminyard/gensio,https://github.com/cminyard/gensio
+main,gpm,1.20.7,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Arch Linux (+6 more); lists 1.20.7,1242,gpm,https://github.com/telmich/gpm,https://www.nico.schottelius.org/software/gpm/
+main,haserl,0.9.36,Natanael Copa <ncopa@alpinelinux.org>,map,homepage haserl.sourceforge.net; lists 0.9.36,21451,Haserl,http://haserl.sourceforge.net,https://haserl.sourceforge.net/
+main,hunspell-en,2020.12.07,Timo Teräs <timo.teras@iki.fi>,map,mapped by Fedora (+3 more); lists 2020.12.07,10782,scowl,https://wordlist.aspell.net/,http://wordlist.aspell.net/dicts/
+main,hunspell-pt,20220621,Timo Teräs <timo.teras@iki.fi>,map,folder natura.di.uminho.pt/download/sources/dictionaries/hunspell; lists 20220621,385653,hunspell-pt,https://natura.di.uminho.pt/download/sources/Dictionaries/hunspell/,https://natura.di.uminho.pt/download/sources/Dictionaries/hunspell/
+main,igmpproxy,0.4,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub pali/igmpproxy; lists 0.4,21357,igmpproxy,https://github.com/pali/igmpproxy,https://github.com/pali/igmpproxy
+main,isl25,0.25,Timo Teräs <timo.teras@iki.fi>,map,folder libisl.sourceforge.io; lists 0.25,13286,isl,https://repo.or.cz/w/isl.git,http://isl.gforge.inria.fr/
+main,jitterentropy-library,3.6.3,pkgname=jitterentropy-library,map,GitHub smuellerdd/jitterentropy-library; lists 3.6.3,29701,jitterentropy-library,http://www.chronox.de/jent.html,https://www.chronox.de/jent/
+main,judy,1.0.5,Andy Postnikov <apostnikov@gmail.com>,map,Sourceforge judy; lists 1.0.5,23331,Judy,http://judy.sourceforge.net/,https://judy.sourceforge.net/
+main,kyua,0.14.1,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Buildroot (+2 more); lists 0.14.1,16901,kyua,https://github.com/jmmv/kyua,https://github.com/freebsd/kyua
+main,ldapvi,1.7,ScrumpyJack <scrumpyjack@st.ilet.to>,map,homepage lichteblau.com/ldapvi; lists 1.7,392558,ldapvi,http://www.lichteblau.com/ldapvi/,http://www.lichteblau.com/ldapvi/
+main,libfastjson,1.2304.0,Ashley Sommer <ashleysommer@gmail.com>,map,GitHub rsyslog/libfastjson; lists 1.2304.0,12043,libfastjson,https://github.com/rsyslog/libfastjson,https://www.rsyslog.com/
+main,libigloo,0.9.5,Francesco Colista <fcolista@alpinelinux.org>,map,folder downloads.xiph.org/releases/igloo; lists 0.9.5,324406,libigloo,https://icecast.org/,https://icecast.org/
+main,libkcapi,1.5.1,pkgname=libkcapi,map,GitHub smuellerdd/libkcapi; lists 1.5.1,16828,libkcapi,http://www.chronox.de/libkcapi.html,https://www.chronox.de/libkcapi/index.html
+main,liblockfile,1.17,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub miquels/liblockfile; lists 1.17,21484,liblockfile,https://github.com/miquels/liblockfile,https://github.com/miquels/liblockfile
+main,libnatpmp,20230423,Guy Godfroy <guy.godfroy@gugod.fr>,map,name libnatpmp on miniupnp.free.fr; lists 20230423,1672,libnatpmp,http://miniupnp.free.fr/files/,http://miniupnp.free.fr/libnatpmp.html
+main,libsepol,3.11,Achill Gilgenast <achill@achill.org>,map,mapped by Buildroot (+7 more); lists 3.11,1717,libselinux,https://github.com/selinuxproject,https://github.com/SELinuxProject/selinux/wiki
+main,libspf2,1.2.11,Natanael Copa <ncopa@alpinelinux.org>,map,"homepage libspf2.org; Anitya's newest is 1.2.10, not 1.2.11: its version check needs a look",369508,libspf2,https://www.libspf2.org,https://www.libspf2.org/
+main,lksctp-tools,1.0.19,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub sctp/lksctp-tools; lists 1.0.19,21497,lksctp-tools,http://lksctp.sourceforge.net,https://lksctp.sourceforge.net/
+main,lldb,23.1.7,Patrycja Rosa <alpine@ptrcnull.me>,map,mapped by Solus; lists 23.1.7,1830,llvm,https://llvm.org,https://llvm.org/
+main,llvm20,20.1.8,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub llvm/llvm-project; lists 20.1.8,1830,llvm,https://llvm.org,https://llvm.org/
+main,llvm21,21.1.8,Achill Gilgenast <achill@achill.org>,map,GitHub llvm/llvm-project; lists 21.1.8,1830,llvm,https://llvm.org,https://llvm.org/
+main,llvm22,22.1.8,Achill Gilgenast <achill@achill.org>,map,GitHub llvm/llvm-project; lists 22.1.8,1830,llvm,https://llvm.org,https://llvm.org/
+main,llvm23,23.1.7,Aelin <aelin@nura.eco>,map,GitHub llvm/llvm-project; lists 23.1.7,1830,llvm,https://llvm.org,https://llvm.org/
+main,ltrace,0.7.3,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Buildroot (+3 more); lists 0.7.3,117364,ltrace,https://tracker.debian.org/pkg/ltrace,https://www.ltrace.org/
+main,lua-bit32,5.3.0,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Buildroot (+1 more); lists 5.3.0,242921,bit32,https://luarocks.org/modules/siffiejoe/bit32,https://github.com/keplerproject/lua-compat-5.2
+main,lua-cliargs,3.0.2,Jakub Jirutka <jakub@jirutka.cz>,map,GitHub amireh/lua_cliargs; lists 3.0.2,380917,lua_cliargs,https://github.com/amireh/lua_cliargs,https://github.com/amireh/lua_cliargs
+main,lua-luassert,1.9.0,Jakub Jirutka <jakub@jirutka.cz>,map,mapped by openSUSE; lists 1.9.0,380925,luassert,https://github.com/lunarmodules/luassert,https://github.com/Olivine-Labs/luassert
+main,lua-lxc,3.0.2,Carlo Landmeter <clandmeter@alpinelinux.org>,map,folder linuxcontainers.org/downloads/lxc; lists 3.0.2,387026,lua-lxc,https://linuxcontainers.org/lxc,https://linuxcontainers.org
+main,lua-lzlib,0.4.3,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub luadist/lzlib; lists 0.4.3,21513,lzlib,https://github.com/LuaDist/lzlib,https://github.com/LuaDist/lzlib
+main,lua-mediator,1.1.2,Jakub Jirutka <jakub@jirutka.cz>,map,GitHub olivine-labs/mediator_lua; lists 1.1.2,380929,mediator_lua,https://github.com/Olivine-Labs/mediator_lua,http://olivinelabs.com/mediator_lua/
+main,lua-resty-lrucache,0.13,Michael Pirogov <vbnet.ru@gmail.com>,map,GitHub openresty/lua-resty-lrucache; lists 0.13,380930,lua-resty-lrucache,https://github.com/openresty/lua-resty-lrucache,https://github.com/openresty/lua-resty-lrucache
+main,lua-say,1.4.1,Jakub Jirutka <jakub@jirutka.cz>,map,mapped by openSUSE; lists 1.4.1,380934,say,https://github.com/lunarmodules/say,https://github.com/Olivine-Labs/say
+main,lua-term,0.08,Jakub Jirutka <jakub@jirutka.cz>,map,GitHub hoelzro/lua-term; lists 0.08,8341,lua-term,https://github.com/hoelzro/lua-term,https://github.com/hoelzro/lua-term
+main,lua5.5,5.5.1,Natanael Copa <ncopa@alpinelinux.org>,map,homepage lua.org; lists 5.5.1,1847,lua,https://www.lua.org,https://www.lua.org/
+main,miniupnpc,2.3.5,Francesco Colista <fcolista@alpinelinux.org>,map,folder miniupnp.free.fr/files; lists 2.3.5,1986,miniupnpc,http://miniupnp.free.fr/files/,http://miniupnp.free.fr
+main,mt-st,1.7,Leonardo Arena <rnalrd@alpinelinux.org>,map,GitHub iustin/mt-st; lists 1.7,341533,mt-st,https://github.com/iustin/mt-st,https://github.com/iustin/mt-st
+main,ncdu,1.22,Achill Gilgenast <achill@achill.org>,map,mapped by Buildroot (+7 more); lists 1.22,6045,ncdu,https://github.com/BratishkaErik/ncdu,https://dev.yorhel.nl/ncdu
+main,ndisc6,1.0.9,Kevin Daudt <kdaudt@alpinelinux.org>,map,folder remlab.net/files/ndisc6; lists 1.0.9,21531,NDisc6,https://www.remlab.net/ndisc6,https://www.remlab.net/ndisc6
+main,nss-pam-ldapd,0.9.11,Natanael Copa <ncopa@alpinelinux.org>,map,folder arthurdejong.org/nss-pam-ldapd; lists 0.9.11,21868,nss-pam-ldapd,http://arthurdejong.org/nss-pam-ldapd,https://arthurdejong.org/nss-pam-ldapd/
+main,ocaml5,5.5.2,Jingyun Hua <huajingyun@loongson.cn>,map,GitHub ocaml/ocaml; lists 5.5.2,2518,ocaml,https://ocaml.org,https://ocaml.org/
+main,open-isns,0.102,Leonardo Arena <rnalrd@alpinelinux.org>,map,GitHub open-iscsi/open-isns; lists 0.102,9393,open-isns,https://github.com/open-iscsi/open-isns,https://github.com/open-iscsi/open-isns
+main,open-lldp,1.1,Leonardo Arena <rnalrd@alpinelinux.org>,map,GitHub intel/openlldp; lists 1.1,115714,openlldp,https://github.com/intel/openlldp,http://www.open-lldp.org
+main,opensbi,1.9,Milan P. Stanić <mps@arvanta.net>,map,GitHub riscv/opensbi; lists 1.9,21804,OpenSBI,https://github.com/riscv/opensbi,https://github.com/riscv/opensbi
+main,opensp,1.5.2,Natanael Copa <ncopa@alpinelinux.org>,map,"Sourceforge openjade; Anitya's newest is 1.3.2, not 1.5.2: its version check needs a look",2564,openjade,http://openjade.sourceforge.net/,https://openjade.sourceforge.net/
+main,openvpn-auth-ldap,2.0.4,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub threerings/openvpn-auth-ldap; lists 2.0.4,32775,openvpn-auth-ldap,https://github.com/threerings/openvpn-auth-ldap,https://github.com/threerings/openvpn-auth-ldap/
+main,ortp,5.4.60,Francesco Colista <fcolista@alpinelinux.org>,map,repository gitlab.linphone.org/bc/public/ortp; lists 5.4.60,21691,ortp,https://www.linphone.org/technical-corner/ortp,https://gitlab.linphone.org/BC/public/ortp
+main,pahole,1.32_git20261003,Dominique Martinet <dominique.martinet@atmark-techno.com>,map,cgit git.kernel.org/pub/scm/devel/pahole/pahole; lists 1.32_git20261003,231624,pahole,https://git.kernel.org/pub/scm/devel/pahole/pahole.git/,https://git.kernel.org/pub/scm/devel/pahole/pahole.git
+main,patchelf,0.18.0,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub nixos/patchelf; lists 0.18.0,2598,patchelf,https://github.com/NixOS/patchelf,https://nixos.org/patchelf.html
+main,perl-b-cow,0.007,Timothy Legge <timlegge@gmail.com>,map,CPAN B-COW; lists 0.007,98356,B-COW,https://metacpan.org/release/B-COW/,https://metacpan.org/release/B-COW/
+main,perl-class-method-modifiers,2.15,Francesco Colista <fcolista@alpinelinux.org>,map,CPAN Class-Method-Modifiers; lists 2.15,6735,Class-Method-Modifiers,http://search.cpan.org/dist/Class-Method-Modifiers,https://metacpan.org/release/Class-Method-Modifiers/
+main,perl-class-tiny,1.008,Natanael Copa <ncopa@alpinelinux.org>,map,CPAN Class-Tiny; lists 1.008,2704,Class-Tiny,http://search.cpan.org/dist/Class-Tiny/,https://metacpan.org/release/Class-Tiny/
+main,perl-common-sense,3.75,Kevin Daudt <kdaudt@alpinelinux.org>,map,CPAN common-sense; lists 3.75,14109,common-sense,http://search.cpan.org/dist/common-sense/,https://metacpan.org/release/common-sense/
+main,perl-crypt-openssl-guess,0.15,Leonardo Arena <rnalrd@alpinelinux.org>,map,CPAN Crypt-OpenSSL-Guess; lists 0.15,17375,Crypt-OpenSSL-Guess,http://search.cpan.org/dist/Crypt-OpenSSL-Guess,https://metacpan.org/release/Crypt-OpenSSL-Guess/
+main,perl-crypt-sysrandom,0.007,Timothy Legge <timlegge@gmail.com>,map,CPAN Crypt-SysRandom; lists 0.007,382783,Crypt-SysRandom,https://metacpan.org/dist/Crypt-SysRandom,https://metacpan.org/release/Crypt-SysRandom/
+main,perl-crypt-urandom,0.55,Timo Teräs <timo.teras@iki.fi>,map,CPAN Crypt-URandom; lists 0.55,6647,Crypt-URandom,http://search.cpan.org/dist/Crypt-URandom/,https://metacpan.org/release/Crypt-URandom/
+main,perl-cryptx,0.091,Timothy Legge <timlegge@gmail.com>,map,CPAN CryptX; lists 0.091,11620,CryptX,http://search.cpan.org/dist/CryptX/,https://metacpan.org/release/CryptX/
+main,perl-devel-overloadinfo,0.008,Timothy Legge <timlegge@gmail.com>,map,CPAN Devel-OverloadInfo; lists 0.008,12461,Devel-OverloadInfo,http://search.cpan.org/dist/Devel-OverloadInfo/,https://metacpan.org/release/Devel-OverloadInfo/
+main,perl-extutils-hascompiler,0.025,pkgname=perl-extutils-hascompiler,map,CPAN ExtUtils-HasCompiler; lists 0.025,9932,ExtUtils-HasCompiler,https://metacpan.org/dist/ExtUtils-HasCompiler/,https://metacpan.org/release/ExtUtils-HasCompiler/
+main,perl-file-slurper,0.014,Timo Teräs <timo.teras@iki.fi>,map,CPAN File-Slurper; lists 0.014,7435,File-Slurper,http://search.cpan.org/dist/File-Slurper/,https://metacpan.org/release/File-Slurper/
+main,perl-gd,2.91,Wen Heping <wenhepingalpine@sohu.com>,map,CPAN GD; lists 2.91,12660,GD,http://search.cpan.org/dist/GD/,https://metacpan.org/release/GD/
+main,perl-html-formatter,2.16,Timothy Legge <timlegge@gmail.com>,map,CPAN HTML-Formatter; lists 2.16,9189,HTML-Formatter,https://metacpan.org/dist/HTML-Formatter/,https://metacpan.org/release/HTML-Formatter/
+main,perl-http-cookiejar,0.014,Francesco Colista <fcolista@alpinelinux.org>,map,CPAN HTTP-CookieJar; lists 0.014,7525,HTTP-CookieJar,http://search.cpan.org/dist/HTTP-CookieJar/,https://metacpan.org/release/HTTP-CookieJar/
+main,perl-inc-latest,0.500,pkgname=perl-inc-latest,map,CPAN inc-latest; lists 0.500,6718,inc-latest,http://search.cpan.org/dist/inc-latest/,https://metacpan.org/release/inc-latest/
+main,perl-json,4.10,Síle Ekaterin Liszka <sheila@vulpine.house>,map,CPAN JSON; lists 4.10,12847,JSON,https://metacpan.org/dist/JSON/,https://metacpan.org/release/JSON
+main,perl-list-moreutils-xs,0.430,Francesco Colista <fcolista@alpinelinux.org>,map,CPAN List-MoreUtils-XS; lists 0.430,15788,List-MoreUtils-XS,http://search.cpan.org/dist/List-MoreUtils-XS/,https://metacpan.org/release/List-MoreUtils-XS/
+main,perl-list-someutils,0.59,Natanael Copa <ncopa@alpinelinux.org>,map,CPAN List-SomeUtils; lists 0.59,9964,List-SomeUtils,http://search.cpan.org/dist/List-SomeUtils/,https://metacpan.org/release/List-SomeUtils/
+main,perl-list-someutils-xs,0.58,Natanael Copa <ncopa@alpinelinux.org>,map,CPAN List-SomeUtils-XS; lists 0.58,10251,List-SomeUtils-XS,https://metacpan.org/dist/List-SomeUtils-XS/,https://metacpan.org/release/List-SomeUtils-XS/
+main,perl-mailtools,2.22,Francesco Colista <fcolista@alpinelinux.org>,map,CPAN MailTools; lists 2.22,10540,MailTools,https://metacpan.org/dist/MailTools/,https://metacpan.org/release/MailTools/
+main,perl-meta,0.015,pkgname=perl-meta,map,CPAN meta; lists 0.015,371297,meta,https://metacpan.org/dist/meta,https://metacpan.org/release/meta/
+main,perl-metrics-any,0.10,Timothy Legge <timlegge@gmail.com>,map,CPAN Metrics-Any; lists 0.10,104585,Metrics-Any,https://metacpan.org/release/Metrics-Any,https://metacpan.org/release/Metrics-Any/
+main,perl-mixin-linewise,0.111,Timothy Legge <timlegge@gmail.com>,map,CPAN Mixin-Linewise; lists 0.111,12547,Mixin-Linewise,http://search.cpan.org/dist/Mixin-Linewise/,https://metacpan.org/release/Mixin-Linewise/
+main,perl-net-dns-resolver-programmable,0.009,Natanael Copa <ncopa@alpinelinux.org>,map,CPAN Net-DNS-Resolver-Programmable; lists 0.009,14230,Net-DNS-Resolver-Programmable,http://search.cpan.org/dist/Net-DNS-Resolver-Programmable/,https://metacpan.org/pod/Net::DNS::Resolver::Programmable
+main,perl-net-snmp,6.0.1,Sheila Aman <sheila@vulpine.house>,map,CPAN Net-SNMP; lists 6.0.1,21727,Net-SNMP,https://metacpan.org/pod/Net::SNMP,https://metacpan.org/release/Net-SNMP/
+main,perl-parallel-forkmanager,2.04,Francesco Colista <fcolista@alpinelinux.org>,map,CPAN Parallel-ForkManager; lists 2.04,5674,Parallel-ForkManager,http://search.cpan.org/dist/Parallel-ForkManager/,https://metacpan.org/release/Parallel-ForkManager/
+main,perl-parse-yapp,1.21,TBK <alpine@jjtc.eu>,map,CPAN Parse-Yapp; lists 1.21,3197,Parse-Yapp,http://search.cpan.org/dist/Parse-Yapp/,https://metacpan.org/release/Parse-Yapp/
+main,perl-perlio-utf8_strict,0.010,Timothy Legge <timlegge@gmail.com>,map,CPAN PerlIO-utf8_strict; lists 0.010,3231,PerlIO-utf8_strict,http://search.cpan.org/dist/PerlIO-utf8_strict/,https://metacpan.org/release/PerlIO-utf8_strict/
+main,perl-pod-coverage-trustpod,0.100006,Timothy Legge <timlegge@gmail.com>,map,CPAN Pod-Coverage-TrustPod; lists 0.100006,16967,Pod-Coverage-TrustPod,http://search.cpan.org/dist/Pod-Coverage-TrustPod/,https://metacpan.org/release/Pod-Coverage-TrustPod/
+main,perl-pod-eventual,0.094003,Timothy Legge <timlegge@gmail.com>,map,CPAN Pod-Eventual; lists 0.094003,12553,Pod-Eventual,http://search.cpan.org/dist/Pod-Eventual/,https://metacpan.org/release/Pod-Eventual/
+main,perl-pod-parser,1.67,pkgname=perl-pod-parser,map,CPAN Pod-Parser; lists 1.67,3244,Pod-Parser,http://search.cpan.org/dist/Pod-Parser/,https://metacpan.org/release/Pod-Parser/
+main,perl-protocol-websocket,0.26,Jakub Jirutka <jakub@jirutka.cz>,map,CPAN Protocol-WebSocket; lists 0.26,3292,Protocol-WebSocket,http://search.cpan.org/dist/Protocol-WebSocket/,https://metacpan.org/release/Protocol-WebSocket
+main,perl-specio,0.53,Leonardo Arena <rnalrd@alpinelinux.org>,map,CPAN Specio; lists 0.53,12453,Specio,https://metacpan.org/dist/Specio/,https://metacpan.org/release/Specio/
+main,perl-sub-info,0.002,pkgname=perl-sub-info,map,CPAN Sub-Info; lists 0.002,12780,Sub-Info,http://search.cpan.org/dist/Sub-Info/,https://metacpan.org/release/Sub-Info/
+main,perl-sub-quote,2.006009,Timo Teräs <timo.teras@iki.fi>,map,CPAN Sub-Quote; lists 2.006009,12678,Sub-Quote,http://metacpan.org/dist/Sub-Quote/,https://metacpan.org/release/Sub-Quote/
+main,perl-super,1.20190531,Leonardo Arena <rnalrd@alpinelinux.org>,map,CPAN SUPER; lists 1.20190531,14306,SUPER,http://search.cpan.org/dist/SUPER/,https://metacpan.org/release/SUPER/
+main,perl-term-table,0.028,pkgname=perl-term-table,map,CPAN Term-Table; lists 0.028,12715,Term-Table,http://search.cpan.org/dist/Term-Table/,https://metacpan.org/release/Term-Table/
+main,perl-test-cpan-meta,0.25,pkgname=perl-test-cpan-meta,map,CPAN Test-CPAN-Meta; lists 0.25,14356,Test-CPAN-Meta,https://metacpan.org/dist/Test-CPAN-Meta/,https://metacpan.org/release/Test-CPAN-Meta/
+main,perl-test-eol,2.02,pkgname=perl-test-eol,map,CPAN Test-EOL; lists 2.02,14360,Test-EOL,http://search.cpan.org/dist/Test-EOL/,https://metacpan.org/release/Test-EOL/
+main,perl-test-file-sharedir,1.001002,pkgname=perl-test-file-sharedir,map,CPAN Test-File-ShareDir; lists 1.001002,6016,Test-File-ShareDir,http://search.cpan.org/dist/Test-File-ShareDir/,https://metacpan.org/release/Test-File-ShareDir/
+main,perl-test-fork,0.02,pkgname=perl-test-fork,map,CPAN Test-Fork; lists 0.02,381344,Test-Fork,https://metacpan.org/release/Test-Fork,https://metacpan.org/release/Test-Fork/
+main,perl-test-metrics-any,0.02,Timothy Legge <timlegge@gmail.com>,map,CPAN Test-Metrics-Any; lists 0.02,104587,Test-Metrics-Any,https://metacpan.org/release/Test-Metrics-Any,https://metacpan.org/release/Test-Metrics-Any/
+main,perl-test-mockmodule,0.179.0,Leonardo Arena <rnalrd@alpinelinux.org>,map,CPAN Test-MockModule; lists 0.179.0,6018,Test-MockModule,https://metacpan.org/dist/Test-MockModule/,https://metacpan.org/release/Test-MockModule/
+main,perl-test-needs,0.002010,Leonardo Arena <rnalrd@alpinelinux.org>,map,CPAN Test-Needs; lists 0.002010,10892,Test-Needs,https://metacpan.org/dist/Test-Needs,https://metacpan.org/release/Test-Needs/
+main,perl-test-notabs,2.02,pkgname=perl-test-notabs,map,CPAN Test-NoTabs; lists 2.02,14365,Test-NoTabs,http://search.cpan.org/dist/Test-NoTabs/,https://metacpan.org/release/Test-NoTabs/
+main,perl-tk,804.036,Timothy Legge <timlegge@gmail.com>,map,CPAN Tk; lists 804.036,3471,Tk,http://search.cpan.org/dist/Tk/,https://metacpan.org/release/Tk/
+main,perl-tree-dag_node,1.39,Timo Teräs <timo.teras@iki.fi>,map,CPAN Tree-DAG_Node; lists 1.39,14405,Tree-DAG_Node,http://search.cpan.org/dist/Tree-DAG_Node/,https://metacpan.org/release/Tree-DAG_Node/
+main,perl-universal-can,1.20140328,Leonardo Arena <rnalrd@alpinelinux.org>,map,CPAN UNIVERSAL-can; lists 1.20140328,6034,UNIVERSAL-can,http://search.cpan.org/dist/UNIVERSAL-can/,https://metacpan.org/release/UNIVERSAL-can/
+main,perl-universal-isa,1.20171012,Leonardo Arena <rnalrd@alpinelinux.org>,map,CPAN UNIVERSAL-isa; lists 1.20171012,6035,UNIVERSAL-isa,http://search.cpan.org/dist/UNIVERSAL-isa/,https://metacpan.org/release/UNIVERSAL-isa/
+main,perl-xml-xpath,1.49,Síle Ekaterin Liszka <sheila@vulpine.house>,map,CPAN XML-XPath; lists 1.49,3544,XML-XPath,https://metacpan.org/dist/XML-XPath/,https://metacpan.org/release/XML-XPath/
+main,perl-xs-parse-keyword,0.52,Milan P. Stanić <mps@arvanta.net>,map,CPAN XS-Parse-Keyword; lists 0.52,198011,XS-Parse-Keyword,https://metacpan.org/release/XS-Parse-Keyword,https://metacpan.org/release/XS-Parse-Keyword/
+main,pgtcl,3.1.1,rubicon <rubicon@mailo.com>,map,GitHub flightaware/pgtcl; lists 3.1.1,384710,PgTcl,https://flightaware.github.io/Pgtcl/,https://flightaware.github.io/Pgtcl/
+main,pkcs11-helper,1.31.0,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub opensc/pkcs11-helper; lists 1.31.0,91990,pkcs11-helper,https://github.com/OpenSC/pkcs11-helper,https://github.com/OpenSC/pkcs11-helper
+main,py3-execnet,2.1.1,Dmitry Romanenko <dmitry@romanenko.in>,map,PyPI execnet; lists 2.1.1,3858,execnet,pypi,https://execnet.readthedocs.io
+main,py3-extras,1.0.0,Francesco Colista <fcolista@alpinelinux.org>,map,PyPI extras; lists 1.0.0,13192,extras,pypi,https://pypi.org/project/extras/
+main,py3-hatch-fancy-pypi-readme,25.1.0,Francesco Colista <fcolista@alpinelinux.org>,map,pypi hatch-fancy-pypi-readme; lists 25.1.0,274452,hatch-fancy-pypi-readme,pypi,https://github.com/hynek/hatch-fancy-pypi-readme
+main,py3-mimeparse,2.0.0,Peter Shkenev <santurysim@gmail.com>,map,GitHub falconry/python-mimeparse; lists 2.0.0,13211,python-mimeparse,pypi,https://github.com/falconry/python-mimeparse
+main,py3-tappy,3.1,Leonardo Arena <rnalrd@alpinelinux.org>,map,PyPI tap.py; lists 3.1,62436,tap.py,pypi,https://github.com/python-tap/tappy
+main,quickjs-ng,0.18.0,Jakub Jirutka <jakub@jirutka.cz>,map,GitHub quickjs-ng/quickjs; lists 0.18.0,377081,quickjs-ng,https://quickjs-ng.github.io/quickjs/,https://quickjs-ng.github.io/quickjs/
+main,rarian,0.8.1,Natanael Copa <ncopa@alpinelinux.org>,map,homepage rarian.freedesktop.org; lists 0.8.1,227350,rarian,https://rarian.freedesktop.org/,https://rarian.freedesktop.org/
+main,razor,2.86,Leonardo Arena <rnalrd@alpinelinux.org>,map,CPAN Razor2-Client-Agent; lists 2.86,241577,Razor2-Client-Agent,https://metacpan.org/release/Razor2-Client-Agent,https://metacpan.org/dist/Razor2-Client-Agent
+main,rpcsvc-proto,1.4.4,Francesco Colista <fcolista@alpinelinux.org>,map,GitHub thkukuk/rpcsvc-proto; lists 1.4.4,155452,rpcsvc-proto,https://github.com/thkukuk/rpcsvc-proto,https://github.com/thkukuk/rpcsvc-proto
+main,rtpproxy,3.1.1,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub sippy/rtpproxy; lists 3.1.1,390469,rtpproxy,https://www.rtpproxy.org,https://www.rtpproxy.org/
+main,ruby-augeas,0.6.0,Kaarle Ritvanen <kunkku@alpinelinux.org>,map,GitHub hercules-team/ruby-augeas; lists 0.6.0,17146,ruby-augeas,rubygems,https://augeas.net/
+main,ruby-benchmark,0.5.0,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems benchmark; lists 0.5.0,38683,benchmark,rubygems,https://github.com/ruby/benchmark
+main,ruby-bigdecimal,4.0.1,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems bigdecimal; lists 4.0.1,197543,bigdecimal,rubygems,https://github.com/ruby/bigdecimal
+main,ruby-csv,3.3.7,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems csv; lists 3.3.7,121423,csv,rubygems,https://github.com/ruby/csv
+main,ruby-fiddle,1.1.8,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems fiddle; lists 1.1.8,140885,fiddle,rubygems,https://github.com/ruby/fiddle
+main,ruby-getoptlong,0.2.1,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems getoptlong; lists 0.2.1,38689,getoptlong,rubygems,https://github.com/ruby/getoptlong
+main,ruby-irb,1.16.0,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems irb; lists 1.16.0,44735,irb,rubygems,https://github.com/ruby/irb
+main,ruby-logger,1.7.0,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems logger; lists 1.7.0,54023,logger,rubygems,https://github.com/ruby/logger
+main,ruby-matrix,0.4.3,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems matrix; lists 0.4.3,141914,matrix,rubygems,https://github.com/ruby/matrix
+main,ruby-net-pop,0.1.2,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems net-pop; lists 0.1.2,38701,net-pop,rubygems,https://github.com/ruby/net-pop
+main,ruby-net-smtp,0.5.2,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems net-smtp; lists 0.5.2,38702,net-smtp,rubygems,https://github.com/ruby/net-smtp
+main,ruby-nkf,0.2.0,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems nkf; lists 0.2.0,135234,nkf,rubygems,https://github.com/ruby/nkf
+main,ruby-observer,0.1.2,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems observer; lists 0.1.2,90212,observer,rubygems,https://github.com/ruby/observer
+main,ruby-ostruct,0.6.3,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems ostruct; lists 0.6.3,212271,ostruct,rubygems,https://github.com/ruby/ostruct
+main,ruby-pstore,0.2.1,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems pstore; lists 0.2.1,38697,pstore,rubygems,https://github.com/ruby/pstore
+main,ruby-rdoc,7.0.4,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems rdoc; Alpine is behind (Anitya: 8.1.0),4479,rdoc,rubygems,https://ruby.github.io/rdoc
+main,ruby-reline,0.6.3,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems reline; lists 0.6.3,24950,reline,rubygems,https://github.com/ruby/reline
+main,ruby-resolv-replace,0.1.1,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems resolv-replace; lists 0.1.1,135237,resolv-replace,rubygems,https://github.com/ruby/resolv-replace
+main,ruby-rinda,0.2.0,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems rinda; lists 0.2.0,135240,rinda,rubygems,https://github.com/ruby/rinda
+main,ruby-rr,3.1.2,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems rr; lists 3.1.2,4441,rr,rubygems,https://github.com/rr/rr
+main,ruby-syslog,0.3.0,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems syslog; lists 0.3.0,135242,syslog,rubygems,https://github.com/ruby/syslog
+main,ruby-test-unit-rr,1.0.5,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems test-unit-rr; lists 1.0.5,4559,test-unit-rr,rubygems,https://github.com/test-unit/test-unit-rr
+main,ruby-test-unit-ruby-core,1.0.16,Jakub Jirutka <jakub@jirutka.cz>,map,rubygems test-unit-ruby-core; lists 1.0.16,356732,test-unit-ruby-core,rubygems,https://github.com/ruby/test-unit-ruby-core
+main,sharutils,4.15.2,Will Sinatra <wpsinatra@gmail.com>,map,GNU project sharutils; lists 4.15.2,4805,sharutils,http://www.gnu.org/software/sharutils/,https://www.gnu.org/software/sharutils/
+main,sipsak,0.9.8.1,Leonardo Arena <rnalrd@alpinelinux.org>,map,GitHub nils-ohlmeier/sipsak; lists 0.9.8.1,80025,sipsak,https://github.com/nils-ohlmeier/sipsak,https://github.com/nils-ohlmeier/sipsak
+main,source-highlight,3.1.9,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by AOSC OS (+4 more); lists 3.1.9,230539,source-highlight,https://ftp.gnu.org/gnu/src-highlite/,https://www.gnu.org/software/src-highlite/
+main,spandsp3,3.1.1,Francesco Colista <fcolista@alpinelinux.org>,map,GitHub freeswitch/spandsp; lists 3.1.1,12600,spandsp,https://github.com/freeswitch/spandsp,https://www.soft-switch.org/installing-spandsp.html
+main,sshpass,1.10,Natanael Copa <ncopa@alpinelinux.org>,map,Sourceforge sshpass; lists 1.10,12961,sshpass,http://sshpass.sourceforge.net/,https://sourceforge.net/projects/sshpass/
+main,statserial,1.1,Francesco Colista <fcolista@alpinelinux.org>,map,folder ibiblio.org/pub/linux/system/serial; lists 1.1,21650,statserial,http://www.ibiblio.org/pub/Linux/system/serial,https://ibiblio.org/pub/linux/system/serial
+main,tcl-tls,1.7.22,pkgname=tcl-tls,map,mapped by Debian; lists 1.7.22,7568,tcltls,https://core.tcl.tk/tcltls/home,https://core.tcl.tk/tcltls/
+main,tolua++,1.0.93,Natanael Copa <ncopa@alpinelinux.org>,map,GitHub luadist/toluapp; lists 1.0.93,230583,toluapp,http://www.codenix.com/~tolua/,https://github.com/LuaDist/toluapp
+main,ucarp,1.5.2,Natanael Copa <ncopa@alpinelinux.org>,map,folder download.pureftpd.org/pub/ucarp; lists 1.5.2,13734,ucarp,https://github.com/jedisct1/UCarp,https://download.pureftpd.org/ucarp/README
+main,unionfs-fuse,3.4,Michael Zhou <zhoumichaely@gmail.com>,map,GitHub rpodgorny/unionfs-fuse; lists 3.4,17617,unionfs-fuse,https://github.com/rpodgorny/unionfs-fuse,https://github.com/rpodgorny/unionfs-fuse
+main,venus-protocol,1.1.3,Milan P. Stanić <mps@arvanta.net>,map,repository gitlab.freedesktop.org/virgl/venus-protocol; lists 1.1.3,393198,venus-protocol,https://gitlab.freedesktop.org/virgl/venus-protocol,https://gitlab.freedesktop.org/virgl/venus-protocol
+main,wasi-libc,27.20250626,Patrycja Rosa <alpine@ptrcnull.me>,map,GitHub webassembly/wasi-libc; Alpine is behind (Anitya: 35),359579,wasi-libc,https://github.com/WebAssembly/wasi-libc,https://github.com/WebAssembly/wasi-libc
+main,wipe,2.3.1,Natanael Copa <ncopa@alpinelinux.org>,map,homepage wipe.sourceforge.net; lists 2.3.1,14490,wipe,http://wipe.sourceforge.net/,https://wipe.sourceforge.net/
+main,xmlto,0.0.29,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Arch Linux (+6 more); lists 0.0.29,13307,xmlto,https://codeberg.org/xmlto/xmlto,https://pagure.io/xmlto/
+main,xorgproto,2026.1,prspkt <prspkt@protonmail.com>,map,folder xorg.freedesktop.org/archive/individual/proto; lists 2026.1,17190,xorgproto,https://cgit.freedesktop.org/xorg/proto/xorgproto/,https://www.x.org
+main,zd1211-firmware,1.5,Natanael Copa <ncopa@alpinelinux.org>,map,homepage sourceforge.net/projects/zd1211; lists 1.5,14849,zd1211-firmware,https://sourceforge.net/projects/zd1211/,https://sourceforge.net/projects/zd1211/

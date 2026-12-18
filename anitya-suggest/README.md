@@ -1,9 +1,20 @@
 # Anitya mapping suggestions for aports
 
-`anitya-main.csv` and `anitya-community.csv` list every aport of main and
-community (edge, `upstream/master`, Dec 18, 2026) that has no Alpine mapping
-in Anitya (release-monitoring.org), with a suggestion for each. Generated
-read-only by our `anitya-suggest` script; nothing was written to Anitya.
+These files list every aport of main and community (edge, `upstream/master`,
+Dec 18, 2026) that has no Alpine mapping in Anitya (release-monitoring.org),
+with a suggestion for each. Generated read-only by our `anitya-suggest` script;
+nothing was written to Anitya.
+
+| file | content |
+| --- | --- |
+| `anitya-<repo>-map.csv` | `map` |
+| `anitya-<repo>-new.csv` | `new` |
+| `anitya-<repo>-review.csv` | `review` |
+| `anitya-<repo>-skip.csv` | `skip` |
+
+`<repo>` is `main` or `community`. The lists are split by suggestion so that
+GitHub can show each file as a table; each file leaves out the columns that
+are empty for its suggestion.
 
 ## Suggestions
 

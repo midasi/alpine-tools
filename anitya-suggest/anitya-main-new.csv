@@ -1,0 +1,63 @@
+repo,origin,pkgver,maintainer,suggestion,reason,new_name,new_backend,new_version_url,homepage,candidates
+main,apache-mod-auth-kerb,5.4,Francesco Colista <fcolista@alpinelinux.org>,new,no project for sourceforge modauthkerb,modauthkerb,Sourceforge,modauthkerb,https://sourceforge.net/projects/modauthkerb/,
+main,apache-mod-auth-radius,1.6.0,Francesco Colista <fcolista@alpinelinux.org>,new,no project for github freeradius/mod_auth_radius,mod_auth_radius,GitHub,FreeRADIUS/mod_auth_radius,http://freeradius.org/mod_auth_radius/,
+main,arpon,3.0,Natanael Copa <ncopa@alpinelinux.org>,new,no project for sourceforge arpon,arpon,Sourceforge,arpon,https://arpon.sourceforge.io/,
+main,bmd-tools,1.0.2,Timo Teräs <timo.teras@iki.fi>,new,no project for github fabled/bmd-tools,bmd-tools,GitHub,fabled/bmd-tools,https://github.com/fabled/bmd-tools,
+main,command-not-found,0.3,Ariadne Conill <ariadne@dereferenced.org>,new,no project for github kaniini/command-not-found,command-not-found,GitHub,kaniini/command-not-found,https://github.com/kaniini/command-not-found,
+main,crconf,0_pre2,Timo Teräs <timo.teras@iki.fi>,new,no project for sourceforge crconf,crconf,Sourceforge,crconf,https://sourceforge.net/projects/crconf/,
+main,dansguardian,2.12.0.3,Natanael Copa <ncopa@alpinelinux.org>,new,no project for sourceforge dansguardian,dansguardian,Sourceforge,dansguardian,http://dansguardian.org,
+main,dnssec-root,20250524,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github iana-org/get-trust-anchor,get-trust-anchor,GitHub,iana-org/get-trust-anchor,https://www.iana.org/dnssec/,
+main,doas-sudo-shim,0.2.0,Jakub Jirutka <jakub@jirutka.cz>,new,no project for github jirutka/doas-sudo-shim,doas-sudo-shim,GitHub,jirutka/doas-sudo-shim,https://github.com/jirutka/doas-sudo-shim,
+main,flashcache-utils,3.1.3,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github facebookarchive/flashcache,flashcache,GitHub,facebookarchive/flashcache,https://github.com/facebookarchive/flashcache,
+main,font-freefont,20120503,Natanael Copa <ncopa@alpinelinux.org>,new,no project for gnu freefont,freefont,GNU project,,https://nongnu.org/freefont/,
+main,fprobe-ulog,1.2,Leonardo Arena <rnalrd@alpinelinux.org>,new,no project for github opoplawski/fprobe-ulog,fprobe-ulog,GitHub,opoplawski/fprobe-ulog,https://github.com/opoplawski/fprobe-ulog,
+main,freetdm,0_git20210830,Francesco Colista <fcolista@alpinelinux.org>,new,no project for github freeswitch/freetdm,freetdm,GitHub,freeswitch/freetdm,https://github.com/freeswitch/freetdm,
+main,gvpe,3.1,Natanael Copa <ncopa@alpinelinux.org>,new,no project for gnu gvpe,gvpe,GNU project,,http://software.schmorp.de/pkg/gvpe.html,
+main,hypermail,2.4.0,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github hypermail-project/hypermail,hypermail,GitHub,hypermail-project/hypermail,http://www.hypermail-project.org,
+main,linux-rpi,6.18.68,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github raspberrypi/linux (only other projects of that name),linux,GitHub,raspberrypi/linux,https://github.com/raspberrypi/linux,"linux (https://kernel.org, #358810); linux (rubygems, #351827)"
+main,lua-file-magic,0.2,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github ncopa/lua-file-magic (only other projects of that name),lua-file-magic,GitHub,ncopa/lua-file-magic,https://github.com/ncopa/lua-file-magic,"file-magic (pypi, #285361)"
+main,lua-filesize,0.1.1,Leo <thinkabit.ukim@gmail.com>,new,no project for github starius/lua-filesize (only other projects of that name),lua-filesize,GitHub,starius/lua-filesize,https://github.com/starius/lua-filesize,"filesize (crates.io, #79028)"
+main,lua-ldbus,20261020,Timo Teräs <timo.teras@iki.fi>,new,no project for github daurnimator/ldbus,ldbus,GitHub,daurnimator/ldbus,https://github.com/daurnimator/ldbus,
+main,lua-lub,1.1.0,Jakub Jirutka <jakub@jirutka.cz>,new,no project for github lubyk/lub,lub,GitHub,lubyk/lub,http://doc.lubyk.org/lub.html,
+main,lua-md5,1.3,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github keplerproject/md5 (only other projects of that name),md5,GitHub,keplerproject/md5,https://github.com/keplerproject/md5,"md5 (crates.io, #16593); MD5 (http://search.cpan.org/dist/MD5/, #14174)"
+main,lua-microlight,1.1.1,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github stevedonovan/microlight,Microlight,GitHub,stevedonovan/Microlight,https://stevedonovan.github.io/microlight/,
+main,lua-mqtt-publish,0.5,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github ncopa/lua-mqtt-publish (only other projects of that name),lua-mqtt-publish,GitHub,ncopa/lua-mqtt-publish,https://github.com/ncopa/lua-mqtt-publish,"mqtt-publish (pypi, #62901)"
+main,lua-openrc,0.2,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github ncopa/lua-openrc (only other projects of that name),lua-openrc,GitHub,ncopa/lua-openrc,https://github.com/ncopa/lua-openrc,"OpenRC (https://github.com/OpenRC/openrc, #11687)"
+main,lua-optarg,0.4,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github ncopa/lua-optarg,lua-optarg,GitHub,ncopa/lua-optarg,https://github.com/ncopa/lua-optarg,
+main,lua-pc,1.0.0,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github luadist/lpc,lpc,GitHub,LuaDist/lpc,https://github.com/LuaDist/lpc,
+main,lua-schema,0_git20170304,Kaarle Ritvanen <kunkku@alpinelinux.org>,new,no project for github sschoener/lua-schema (only other projects of that name),lua-schema,GitHub,sschoener/lua-schema,https://github.com/sschoener/lua-schema,"schema (https://github.com/gorilla/schema, #20843); schema (pypi, #11094)"
+main,lua-soap,3.0,Timo Teräs <timo.teras@iki.fi>,new,no project for github tomasguisasola/luasoap,luasoap,GitHub,tomasguisasola/luasoap,https://tomasguisasola.github.io/luasoap/,
+main,lua-subprocess,0_git20230625,Ted Trask <ttrask01@yahoo.com>,new,no project for github tdtrask/lua-subprocess (only other projects of that name),lua-subprocess,GitHub,tdtrask/lua-subprocess,https://github.com/tdtrask/lua-subprocess,"subprocess (crates.io, #266667); subprocess (rubygems, #89573)"
+main,lua-unit,3.4,Leonardo Arena <rnalrd@alpinelinux.org>,new,no project for github bluebird75/luaunit (only other projects of that name),luaunit,GitHub,bluebird75/luaunit,https://github.com/bluebird75/luaunit,"unit (https://github.com/rck/unit, #218889); unit (https://unit.nginx.org/, #17346)"
+main,lua-xctrl,2015.04.10,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github yetanothergeek/xctrl (only other projects of that name),xctrl,GitHub,yetanothergeek/xctrl,https://github.com/yetanothergeek/xctrl,"xctrl (pypi, #269584)"
+main,macifrename,0.1.2,Ariadne Conill <ariadne@dereferenced.org>,new,no project for sourcehut ~kaniini/macifrename,macifrename,SourceHut,~kaniini/macifrename,https://git.sr.ht/~kaniini/macifrename,
+main,musl-nscd,1.2.1,Miguel da Silva <midas@contauro.com>,new,no project for github pikhq/musl-nscd,musl-nscd,GitHub,pikhq/musl-nscd,https://github.com/pikhq/musl-nscd,
+main,one-context,0.9.0,Jakub Jirutka <jakub@jirutka.cz>,new,no project for github jirutka/one-context,one-context,GitHub,jirutka/one-context,https://github.com/jirutka/one-context/,
+main,opennhrp,0.14.1,Natanael Copa <ncopa@alpinelinux.org>,new,no project for sourceforge opennhrp,opennhrp,Sourceforge,opennhrp,https://sourceforge.net/projects/opennhrp/,
+main,openvpn-ad-check,1.1,Alan Lacerda <alacerda@alpinelinux.org>,new,no project for sourceforge openvpnadcheck,openvpnadcheck,Sourceforge,openvpnadcheck,https://sourceforge.net/p/openvpnadcheck,
+main,perl-snmp-session,1.16,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github sleinen/snmp-session,snmp-session,GitHub,sleinen/snmp-session,https://github.com/sleinen/snmp-session,
+main,perl-test-without,0.10,Leonardo Arena <rnalrd@alpinelinux.org>,new,no project for cpan test-without,Test-Without,CPAN (perl),,https://metacpan.org/pod/Test::Without,
+main,pingu,1.5.1,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github ncopa/pingu,pingu,GitHub,ncopa/pingu,https://github.com/ncopa/pingu,
+main,pstree,2.40,Sören Tempel <soeren+alpine@soeren-tempel.net>,new,no project for github fredhucht/pstree (only other projects of that name),pstree,GitHub,FredHucht/pstree,https://github.com/FredHucht/pstree,"pstree (pypi, #216815)"
+main,raspberrypi-bootloader,1.20261211,macmpi <spam@ipik.org>,new,no project for github raspberrypi/rpi-firmware,rpi-firmware,GitHub,raspberrypi/rpi-firmware,https://github.com/raspberrypi/rpi-firmware,
+main,raspberrypi-firmware-nonfree-brcmfmac-conf,0.20261123,macmpi <spam@ipik.org>,new,no project for github rpi-distro/firmware-nonfree,firmware-nonfree,GitHub,RPi-Distro/firmware-nonfree,https://github.com/RPi-Distro/firmware-nonfree/blob/trixie/debian/rpi-brcmfmac.conf,
+main,rkbin,0_git20260626,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github rockchip-linux/rkbin,rkbin,GitHub,rockchip-linux/rkbin,https://github.com/rockchip-linux/rkbin,
+main,rtapd,1.7,Michael Mason <ms13sp@gmail.com>,new,no project for sourceforge rtnppd,rtnppd,Sourceforge,rtnppd,https://sourceforge.net/projects/rtnppd/,
+main,rtnppd,1.7b,Michael Mason <ms13sp@gmail.com>,new,no project for sourceforge rtnppd,rtnppd,Sourceforge,rtnppd,https://sourceforge.net/projects/rtnppd/,
+main,ruby-abbrev,0.1.2,Jakub Jirutka <jakub@jirutka.cz>,new,no project for github ruby/abbrev (only other projects of that name),abbrev,GitHub,ruby/abbrev,https://github.com/ruby/abbrev,"abbrev (npm, #2142); abbrev (pypi, #183889)"
+main,ruby-drb,2.2.3,Jakub Jirutka <jakub@jirutka.cz>,new,no project for github ruby/drb (only other projects of that name),drb,GitHub,ruby/drb,https://github.com/ruby/drb,"drb (pypi, #252712)"
+main,ruby-mutex_m,0.3.0,Jakub Jirutka <jakub@jirutka.cz>,new,no project for github ruby/mutex_m,mutex_m,GitHub,ruby/mutex_m,https://github.com/ruby/mutex_m,
+main,ruby-prime,0.1.4,Jakub Jirutka <jakub@jirutka.cz>,new,no project for github ruby/prime,prime,GitHub,ruby/prime,https://github.com/ruby/prime,
+main,ruby-repl_type_completor,0.1.18,Jakub Jirutka <jakub@jirutka.cz>,new,no project for github ruby/repl_type_completor,repl_type_completor,GitHub,ruby/repl_type_completor,https://github.com/ruby/repl_type_completor,
+main,sc,7.16,ScrumpyJack <scrumpyjack@st.ilet.to>,new,no project for github erithmetic/sc,sc,GitHub,erithmetic/sc,https://github.com/erithmetic/sc,
+main,sendpage,1.0.3,,new,no project for sourceforge sendpage,sendpage,Sourceforge,sendpage,https://sourceforge.net/projects/sendpage/,
+main,snort-extra,3.9.2.0,Steve McMaster <steve@mcmaster.io>,new,no project for github snort3/snort3_extra,snort3_extra,GitHub,snort3/snort3_extra,https://github.com/snort3/snort3_extra,
+main,sqsh,2.5.16.1,,new,no project for sourceforge sqsh,sqsh,Sourceforge,sqsh,https://sourceforge.net/projects/sqsh/,
+main,su-exec,0.3,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github ncopa/su-exec,su-exec,GitHub,ncopa/su-exec,https://github.com/ncopa/su-exec,
+main,termrec,0.19,mio <miyopan@e.email>,new,no project for github kilobyte/termrec,termrec,GitHub,kilobyte/termrec,https://angband.pl/termrec.html,
+main,treescan,0.1,Ariadne Conill <ariadne@ariadne.space>,new,no project for github kaniini/treescan,treescan,GitHub,kaniini/treescan,https://github.com/kaniini/treescan,
+main,unfs3,0.10.0,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github unfs3/unfs3,unfs3,GitHub,unfs3/unfs3,https://unfs3.github.io/,
+main,v86d,0.1.10,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github mjanusz/v86d,v86d,GitHub,mjanusz/v86d,https://github.com/mjanusz/v86d,
+main,xmlindent,0.2.17,Timo Teräs <timo.teras@iki.fi>,new,no project for sourceforge xmlindent,xmlindent,Sourceforge,xmlindent,https://xmlindent.sourceforge.net/,
+main,yx,1.0.2,Jake Buchholz Göktürk <tomalok@gmail.com>,new,no project for gitlab gitlab.com/tomalok/yx (only other projects of that name),yx,GitLab,https://gitlab.com/tomalok/yx,https://gitlab.com/tomalok/yx,"yx (pypi, #296307)"
+main,zonenotify,0.1,Natanael Copa <ncopa@alpinelinux.org>,new,no project for github morettoni/zonenotify,zonenotify,GitHub,morettoni/zonenotify,https://github.com/morettoni/zonenotify,
