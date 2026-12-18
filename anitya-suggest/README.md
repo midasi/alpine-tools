@@ -61,7 +61,7 @@ would be flagged outdated for good. Is that the way you want them, or should
 they stay unmapped? (pkgs.alpinelinux.org shows `llvm16` as "not found in
 Anitya", although it is mapped to `llvm~16`.)
 
-A per-major project must keep one major only. `llvm~16` (#369425) does not:
+A per-major project must keep one major only. `llvm~16` ([#369425](https://release-monitoring.org/project/369425/)) does not:
 it uses the GitHub backend with a regex, but Anitya applies a regex only with
 the `custom` backend, so it sees every tag and reports 23.1.8.
 
@@ -83,5 +83,5 @@ projects. Paging is no problem here: new tags come first, so a new 16.x or
 older versions of a new project may be missing at first.
 
 Where upstream has a complete download directory, the `custom` backend needs
-no maintenance: `ceph~16` (#320486) reads `https://download.ceph.com/tarballs/`
+no maintenance: `ceph~16` ([#320486](https://release-monitoring.org/project/320486/)) reads `https://download.ceph.com/tarballs/`
 with the regex `ceph-(16\..*?)\.tar\.gz`. LLVM has no such list.
