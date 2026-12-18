@@ -174,3 +174,4 @@ main,wipe,2.3.1,Natanael Copa <ncopa@alpinelinux.org>,map,homepage wipe.sourcefo
 main,xmlto,0.0.29,Natanael Copa <ncopa@alpinelinux.org>,map,mapped by Arch Linux (+6 more); lists 0.0.29,13307,xmlto,https://codeberg.org/xmlto/xmlto,https://pagure.io/xmlto/
 main,xorgproto,2026.1,prspkt <prspkt@protonmail.com>,map,folder xorg.freedesktop.org/archive/individual/proto; lists 2026.1,17190,xorgproto,https://cgit.freedesktop.org/xorg/proto/xorgproto/,https://www.x.org
 main,zd1211-firmware,1.5,Natanael Copa <ncopa@alpinelinux.org>,map,homepage sourceforge.net/projects/zd1211; lists 1.5,14849,zd1211-firmware,https://sourceforge.net/projects/zd1211/,https://sourceforge.net/projects/zd1211/
+main,man-pages-posix,2017a,Sören Tempel <soeren+alpine@soeren-tempel.net>,map,mapped by RPM Fusion; lists 2017a,371206,manpages-posix,https://git.kernel.org/pub/scm/docs/man-pages/man-pages-posix.git/about/,https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/man-pages-posix/
