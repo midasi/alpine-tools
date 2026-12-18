@@ -61,7 +61,7 @@ main,bonding,2.6,Natanael Copa <ncopa@alpinelinux.org>,skip,Alpine's own package
 main,bridge,1.5,Natanael Copa <ncopa@alpinelinux.org>,skip,Alpine's own package (url on alpinelinux.org),https://wiki.alpinelinux.org/wiki/Bridge
 main,bsd-compat-headers,0.7.2,Patrycja Rosa <alpine@ptrcnull.me>,skip,Alpine's own package (url on alpinelinux.org),https://gitlab.alpinelinux.org/alpine/aports
 main,build-base,0.5,Natanael Copa <ncopa@alpinelinux.org>,skip,Alpine's own package (url on alpinelinux.org),https://gitlab.alpinelinux.org/alpine/aports/-/blob/master/main/build-base/APKBUILD
-main,compat-pvgrub,1,pkgname=compat-pvgrub,skip,Alpine's own package (url on alpinelinux.org),https://www.alpinelinux.org/
+main,compat-pvgrub,1,,skip,Alpine's own package (url on alpinelinux.org),https://www.alpinelinux.org/
 main,dmvpn,1.4.4,Kaarle Ritvanen <kunkku@alpinelinux.org>,skip,Alpine's own package (url on alpinelinux.org),https://gitlab.alpinelinux.org/alpine/dmvpn-tools
 main,dns-root-hints,2024021501,Leonardo Arena <rnalrd@alpinelinux.org>,skip,no upstream source (only local files),https://www.internic.net/domain
 main,docs,0.2,Natanael Copa <ncopa@alpinelinux.org>,skip,Alpine's own package (url on alpinelinux.org),https://alpinelinux.org
@@ -76,7 +76,7 @@ main,lua-augeas,0.1.2,Natanael Copa <ncopa@alpinelinux.org>,skip,Alpine's own pa
 main,lua-dns,20080404,Natanael Copa <ncopa@alpinelinux.org>,skip,no upstream source (only local files),https://github.com/abma/dns.lua
 main,lua-posixtz,0.5,Natanael Copa <ncopa@alpinelinux.org>,skip,Alpine's own package (url on alpinelinux.org),http://git.alpinelinux.org/cgit/posixtz.git/
 main,merge-usr,1.0.3_git20260616,Pablo Correa Gomez <pabloyoyoista@postmarketos.org>,skip,Alpine's own package (url on alpinelinux.org),https://gitlab.alpinelinux.org/postmarketos/merge-usr
-main,musl-legacy-error,0.5,pkgname=musl-legacy-error,skip,no upstream source (only local files),https://voidlinux.org
+main,musl-legacy-error,0.5,,skip,no upstream source (only local files),https://voidlinux.org
 main,network-extras,2.1,Natanael Copa <ncopa@alpinelinux.org>,skip,Alpine's own package (url on alpinelinux.org),https://alpinelinux.org/
 main,paxrelabel,0.1.1,Ariadne Conill <ariadne@ariadne.space>,skip,Alpine's own package (url on alpinelinux.org),https://gitlab.alpinelinux.org/ariadne/paxrelabel
 main,postgresql-common,1.5,Jakub Jirutka <jakub@jirutka.cz>,skip,no upstream source (only local files),https://www.postgresql.org/

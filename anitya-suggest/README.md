@@ -2,8 +2,8 @@
 
 These files list every aport of main and community (edge, `upstream/master`,
 Dec 18, 2026) that has no Alpine mapping in Anitya (release-monitoring.org),
-with a suggestion for each. Generated read-only by our `anitya-suggest` script;
-nothing was written to Anitya.
+with a suggestion for each. Generated read-only by `anitya-suggest`; nothing
+was written to Anitya.
 
 | file | content |
 | --- | --- |
@@ -36,6 +36,16 @@ are empty for its suggestion.
 | `new_name`, `new_backend`, `new_version_url` | the project to create (`new`; folder suggestions in `review`) |
 | `homepage` | the APKBUILD's `url` |
 | `candidates` | other Anitya projects found by name |
+
+`new_version_url` holds what Anitya's `version_url` field expects for the
+backend, which is not always a URL:
+
+| backend | `new_version_url` |
+| --- | --- |
+| GitHub, SourceHut | `owner/project` (e.g. `rsyslog/libfastjson`) |
+| Sourceforge | the SourceForge RSS feed name |
+| GitLab, Gitea, Cgit, folder | the full URL |
+| PyPI, CPAN, crates.io, npmjs, PECL, GNU project, GNOME | empty: `new_name` is the registry name |
 
 Notes in `reason`: "its version check needs a look" means the project is right
 but Anitya does not list the APKBUILD's version; "Alpine is behind" means
