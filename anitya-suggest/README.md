@@ -1,0 +1,32 @@
+# Anitya mapping suggestions for aports
+
+`anitya-main.csv` and `anitya-community.csv` list every aport of main and
+community (edge, `upstream/master`, Dec 18, 2026) that has no Alpine mapping
+in Anitya (release-monitoring.org), with a suggestion for each. Generated
+read-only by our `anitya-suggest` script; nothing was written to Anitya.
+
+## Suggestions
+
+| suggestion | meaning |
+| --- | --- |
+| `map` | An existing Anitya project is the upstream (same repository, registry name or homepage, or the project other distributions map the package to) and lists the APKBUILD's version. Map the package to `project_id`. |
+| `new` | No project exists; the upstream has a known backend. Create the project (`new_name`, `new_backend`, `new_version_url`), then map it. |
+| `review` | Needs a person: no backend, only name matches, several matches, or the version is missing. `reason` says why; a folder backend is suggested where the download directory could work. |
+| `skip` | Alpine's own package or no upstream source. |
+
+## Columns
+
+| column | content |
+| --- | --- |
+| `repo`, `origin`, `pkgver` | the aport |
+| `maintainer` | from the APKBUILD (empty: unmaintained) |
+| `suggestion`, `reason` | the class above and the evidence |
+| `project_id`, `project`, `ecosystem` | the Anitya project (`map`, some `review`) |
+| `new_name`, `new_backend`, `new_version_url` | the project to create (`new`; folder suggestions in `review`) |
+| `homepage` | the APKBUILD's `url` |
+| `candidates` | other Anitya projects found by name |
+
+Notes in `reason`: "its version check needs a look" means the project is right
+but Anitya does not list the APKBUILD's version; "Alpine is behind" means
+Anitya already knows a newer version. New projects are best verified with
+Anitya's dry-run version check before they are created.
